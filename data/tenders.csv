@@ -1,0 +1,1038 @@
+tender_id,opp_id,portal,segment,bid_due_date,prebid_query_date,emd_required_inr_lakh,emd_status,pbg_status,docs_ready_pct,bidders,qualified_bidders,our_price_inr_lakh,l1_price_inr_lakh,l1_bidder,result
+TND-0001,OPP-0001,GeM,Defence,2024-06-19,2024-06-04,0.69,Submitted,Not required yet,100,6,6,34.7,31.8,Competitor A,Lost
+TND-0002,OPP-0002,State portal,Government,2024-01-06,2023-12-30,0.62,Submitted,Not required yet,100,6,4,31.2,28.4,Competitor B,Lost
+TND-0003,OPP-0003,Direct RFP,Government,2024-04-24,2024-04-13,0.0,Not required,Not required yet,100,6,1,27.0,22.0,Competitor D,Lost
+TND-0004,OPP-0004,GeM,Defence,2024-09-05,2024-08-28,0.42,Submitted,Not required yet,100,4,2,20.8,18.3,Competitor B,Lost
+TND-0005,OPP-0005,GeM,Law Enforcement,2025-10-21,2025-10-08,0.58,Submitted,Not required yet,100,6,6,29.2,,,Under evaluation
+TND-0006,OPP-0006,Direct RFP,Defence,2024-07-09,2024-06-24,0.0,Not required,Not required yet,100,4,2,133.4,121.5,Competitor C,Lost
+TND-0007,OPP-0007,State portal,Law Enforcement,2024-08-02,2024-07-18,0.59,Submitted,Not required yet,100,5,4,29.4,27.8,Competitor B,Lost
+TND-0008,OPP-0008,GeM,Law Enforcement,2025-04-11,2025-03-31,0.25,Submitted,Not required yet,100,6,6,12.4,10.8,Competitor A,Lost
+TND-0009,OPP-0010,GeM,Defence,2024-05-16,2024-05-05,0.5,Submitted,Not required yet,100,4,3,24.8,21.4,Competitor A,Lost
+TND-0010,OPP-0011,Direct RFP,Enterprise,2025-09-23,2025-09-15,0.0,Not required,Issued,100,2,1,12.4,12.4,Us,Won
+TND-0011,OPP-0012,GeM,Law Enforcement,2024-11-09,2024-10-31,0.81,Submitted,Issued,100,7,1,40.7,40.7,Us,Won
+TND-0012,OPP-0013,Direct RFP,Enterprise,2025-09-17,2025-09-07,0.0,Not required,Issued,100,4,4,11.6,11.6,Us,Won
+TND-0013,OPP-0014,Direct RFP,Defence,2025-01-21,2025-01-07,0.0,Not required,Not required yet,100,4,1,13.2,10.7,Competitor C,Lost
+TND-0014,OPP-0015,GeM,Law Enforcement,2024-06-27,2024-06-17,0.6,Submitted,Not required yet,100,7,7,29.8,28.5,Competitor A,Lost
+TND-0015,OPP-0016,State portal,Law Enforcement,2025-05-09,2025-04-24,0.34,Submitted,Not required yet,100,6,4,16.9,16.2,Competitor E,Lost
+TND-0016,OPP-0017,CPPP,Government,2025-03-21,2025-03-08,0.86,Submitted,Not required yet,100,5,2,42.8,36.6,Competitor A,Lost
+TND-0017,OPP-0018,Direct RFP,Enterprise,2025-06-07,2025-05-26,0.0,Not required,Not required yet,100,6,3,13.0,11.9,Competitor B,Lost
+TND-0018,OPP-0019,State portal,Government,2023-11-19,2023-11-06,0.33,Submitted,Issued,100,2,2,16.4,16.4,Us,Won
+TND-0019,OPP-0020,CPPP,Government,2026-02-21,2026-02-10,1.37,Requested from Finance,Not required yet,100,2,2,,,,Not yet submitted
+TND-0020,OPP-0021,CPPP,Defence,2024-01-21,2024-01-08,0.42,Submitted,Not required yet,100,2,2,20.9,17.8,Competitor D,Lost
+TND-0021,OPP-0022,GeM,Law Enforcement,2025-11-27,2025-11-14,0.13,Submitted,Not required yet,90,7,1,,,,Not yet submitted
+TND-0022,OPP-0023,GeM,Defence,2025-05-25,2025-05-14,0.6,Submitted,Issued,100,5,2,30.2,30.2,Us,Won
+TND-0023,OPP-0024,CPPP,Law Enforcement,2026-03-17,2026-03-05,0.95,Submitted,Not required yet,90,4,3,,,,Not yet submitted
+TND-0024,OPP-0025,Direct RFP,Enterprise,2024-08-22,2024-08-11,0.0,Not required,Not required yet,100,2,2,19.7,18.1,Competitor B,Lost
+TND-0025,OPP-0026,Direct RFP,Enterprise,2025-02-03,2025-01-19,0.0,Not required,Issued,100,3,3,57.4,57.4,Us,Won
+TND-0026,OPP-0027,GeM,Law Enforcement,2024-02-26,2024-02-14,0.45,Submitted,Not required yet,100,5,3,22.6,18.3,Competitor B,Lost
+TND-0027,OPP-0028,GeM,Law Enforcement,2026-01-16,2026-01-07,0.68,Requested from Finance,Not required yet,75,5,1,,,,Not yet submitted
+TND-0028,OPP-0029,GeM,Government,2024-03-26,2024-03-14,0.16,Submitted,Not required yet,100,5,2,8.2,7.6,Competitor D,Lost
+TND-0029,OPP-0030,GeM,Law Enforcement,2025-12-03,2025-11-20,1.57,Submitted,Not required yet,60,2,1,,,,Not yet submitted
+TND-0030,OPP-0031,CPPP,Government,2024-10-17,2024-10-03,0.38,Submitted,Not required yet,100,3,2,18.8,16.0,Competitor A,Lost
+TND-0031,OPP-0032,GeM,Law Enforcement,2025-01-15,2025-01-04,0.8,Submitted,Not required yet,100,7,4,39.8,37.3,Competitor D,Lost
+TND-0032,OPP-0033,GeM,Law Enforcement,2025-02-16,2025-02-03,0.12,Submitted,Not required yet,100,4,1,6.2,5.7,Competitor E,Lost
+TND-0033,OPP-0034,Direct RFP,Law Enforcement,2024-05-27,2024-05-18,0.0,Not required,Issued,100,2,2,6.8,6.8,Us,Won
+TND-0034,OPP-0035,GeM,Government,2024-08-12,2024-07-28,0.56,Submitted,Not required yet,100,2,2,28.2,24.5,Competitor E,Lost
+TND-0035,OPP-0036,CPPP,Defence,2024-04-07,2024-03-31,1.15,Submitted,Not required yet,100,6,1,57.6,53.8,Competitor A,Lost
+TND-0036,OPP-0040,Direct RFP,Enterprise,2024-12-04,2024-11-19,0.0,Not required,Not required yet,100,2,2,8.7,7.0,Competitor B,Lost
+TND-0037,OPP-0041,CPPP,Law Enforcement,2026-01-08,2025-12-24,0.42,Submitted,Not required yet,40,7,2,,,,Not yet submitted
+TND-0038,OPP-0042,Direct RFP,Defence,2024-06-18,2024-06-06,0.0,Not required,Issued,100,6,4,32.0,32.0,Us,Won
+TND-0039,OPP-0044,GeM,Law Enforcement,2024-09-03,2024-08-20,0.44,Submitted,Issued,100,4,2,21.8,21.8,Us,Won
+TND-0040,OPP-0045,Direct RFP,Enterprise,2023-12-05,2023-11-26,0.0,Not required,Issued,100,4,4,10.0,10.0,Us,Won
+TND-0041,OPP-0046,GeM,Enterprise,2024-05-12,2024-05-03,0.62,Submitted,Not required yet,100,3,1,30.8,29.4,Competitor B,Lost
+TND-0042,OPP-0047,Direct RFP,Government,2024-03-25,2024-03-14,0.0,Not required,Issued,100,6,2,33.7,33.7,Us,Won
+TND-0043,OPP-0048,Direct RFP,Defence,2025-08-15,2025-08-03,0.0,Not required,Not required yet,100,4,4,15.3,12.8,Competitor A,Lost
+TND-0044,OPP-0049,CPPP,Law Enforcement,2025-04-09,2025-03-26,1.05,Submitted,Issued,100,2,2,52.7,52.7,Us,Won
+TND-0045,OPP-0050,Direct RFP,Defence,2025-01-20,2025-01-09,0.0,Not required,Not required yet,100,3,3,90.9,78.9,Competitor E,Lost
+TND-0046,OPP-0051,Direct RFP,Enterprise,2024-08-08,2024-07-24,0.0,Not required,Not required yet,100,4,2,84.7,68.7,Competitor C,Lost
+TND-0047,OPP-0052,CPPP,Law Enforcement,2025-03-23,2025-03-11,0.49,Submitted,Not required yet,100,4,3,24.5,24.3,Competitor C,Lost
+TND-0048,OPP-0053,GeM,Government,2025-12-15,2025-12-02,0.28,Submitted,Not required yet,75,2,2,,,,Not yet submitted
+TND-0049,OPP-0054,CPPP,Government,2025-06-30,2025-06-20,1.11,Submitted,Not required yet,100,4,1,55.7,53.3,Competitor D,Lost
+TND-0050,OPP-0055,GeM,Government,2024-06-19,2024-06-10,1.36,Submitted,Not required yet,100,3,3,68.0,68.0,Us,Lost
+TND-0051,OPP-0056,Direct RFP,Government,2025-07-17,2025-07-03,0.0,Not required,Not required yet,100,4,1,31.6,30.5,Competitor A,Lost
+TND-0052,OPP-0057,GeM,Defence,2024-01-08,2023-12-26,0.43,Submitted,Not required yet,100,5,2,21.5,21.4,Competitor C,Lost
+TND-0053,OPP-0058,CPPP,Government,2024-01-18,2024-01-07,0.32,Submitted,Issued,100,7,6,15.8,15.8,Us,Won
+TND-0054,OPP-0060,CPPP,Law Enforcement,2026-04-30,2026-04-20,1.21,Requested from Finance,Not required yet,60,5,1,,,,Not yet submitted
+TND-0055,OPP-0061,GeM,Government,2023-11-14,2023-10-30,1.27,Submitted,Not required yet,100,4,1,63.4,60.3,Competitor D,Lost
+TND-0056,OPP-0062,Direct RFP,Defence,2024-09-03,2024-08-24,0.0,Not required,Not required yet,100,6,1,32.7,31.7,Competitor E,Lost
+TND-0057,OPP-0064,CPPP,Law Enforcement,2024-08-30,2024-08-20,0.88,Submitted,Not required yet,100,4,1,44.2,42.1,Competitor E,Lost
+TND-0058,OPP-0066,Direct RFP,Government,2025-04-04,2025-03-25,0.0,Not required,Not required yet,100,6,3,56.9,56.9,Us,Lost
+TND-0059,OPP-0068,CPPP,Defence,2024-05-18,2024-05-07,0.86,Submitted,Not required yet,100,6,5,43.1,42.2,Competitor C,Lost
+TND-0060,OPP-0069,CPPP,Law Enforcement,2025-11-12,2025-11-01,1.03,Submitted,Not required yet,100,4,1,51.3,,,Under evaluation
+TND-0061,OPP-0073,Direct RFP,Law Enforcement,2024-12-30,2024-12-22,0.0,Not required,Not required yet,100,7,5,27.9,27.0,Competitor C,Lost
+TND-0062,OPP-0074,Direct RFP,Enterprise,2025-04-05,2025-03-22,0.0,Not required,Not required yet,100,7,4,36.6,36.2,Competitor D,Lost
+TND-0063,OPP-0076,Direct RFP,Enterprise,2025-08-17,2025-08-09,0.0,Not required,Not required yet,100,4,4,31.5,28.5,Competitor C,Lost
+TND-0064,OPP-0077,GeM,Government,2024-10-17,2024-10-06,1.93,Submitted,Not required yet,100,3,3,96.6,81.8,Competitor C,Lost
+TND-0065,OPP-0078,GeM,Defence,2025-08-04,2025-07-28,0.34,Submitted,Not required yet,100,4,2,17.1,14.4,Competitor E,Lost
+TND-0066,OPP-0079,Direct RFP,Defence,2026-02-08,2026-01-25,0.0,Not required,Not required yet,100,4,2,,,,Not yet submitted
+TND-0067,OPP-0080,Direct RFP,Enterprise,2025-03-22,2025-03-14,0.0,Not required,Not required yet,100,7,1,17.3,16.8,Competitor B,Lost
+TND-0068,OPP-0081,Direct RFP,Enterprise,2025-06-23,2025-06-15,0.0,Not required,Not required yet,100,3,1,83.8,78.3,Competitor A,Lost
+TND-0069,OPP-0082,GeM,Government,2025-12-20,2025-12-05,0.62,Requested from Finance,Not required yet,100,5,5,,,,Not yet submitted
+TND-0070,OPP-0083,GeM,Law Enforcement,2026-01-18,2026-01-03,0.47,Pending,Not required yet,100,5,1,,,,Not yet submitted
+TND-0071,OPP-0084,Direct RFP,Enterprise,2026-01-03,2025-12-25,0.0,Not required,Not required yet,90,4,1,,,,Not yet submitted
+TND-0072,OPP-0085,GeM,Law Enforcement,2024-12-19,2024-12-10,0.95,Submitted,Issued,100,5,3,47.3,47.3,Us,Won
+TND-0073,OPP-0086,GeM,Law Enforcement,2024-01-21,2024-01-13,0.68,Submitted,Not required yet,100,3,3,33.8,26.7,Competitor D,Lost
+TND-0074,OPP-0088,Direct RFP,Defence,2026-03-06,2026-02-21,0.0,Not required,Not required yet,75,6,2,,,,Not yet submitted
+TND-0075,OPP-0090,GeM,Defence,2026-02-07,2026-01-23,0.32,Requested from Finance,Not required yet,60,3,3,,,,Not yet submitted
+TND-0076,OPP-0092,GeM,Government,2024-10-23,2024-10-15,1.06,Submitted,Issued,100,3,1,53.0,53.0,Us,Won
+TND-0077,OPP-0093,State portal,Law Enforcement,2024-03-25,2024-03-10,0.89,Submitted,Issued,100,7,4,44.3,44.3,Us,Won
+TND-0078,OPP-0095,Direct RFP,Government,2025-08-01,2025-07-23,0.0,Not required,Not required yet,100,5,5,9.1,9.1,Us,Lost
+TND-0079,OPP-0096,GeM,Law Enforcement,2025-09-29,2025-09-14,0.66,Submitted,Not required yet,100,3,1,32.9,29.7,Competitor E,Lost
+TND-0080,OPP-0098,CPPP,Government,2025-12-07,2025-11-28,0.28,Submitted,Not required yet,40,6,1,,,,Not yet submitted
+TND-0081,OPP-0100,CPPP,Government,2026-01-30,2026-01-23,1.17,Submitted,Not required yet,100,3,2,,,,Not yet submitted
+TND-0082,OPP-0101,Direct RFP,Defence,2023-12-12,2023-12-05,0.0,Not required,Not required yet,100,5,1,165.4,144.1,Competitor C,Lost
+TND-0083,OPP-0103,CPPP,Government,2025-06-13,2025-05-29,0.82,Submitted,Not required yet,100,7,7,41.1,37.9,Competitor A,Lost
+TND-0084,OPP-0104,Direct RFP,Law Enforcement,2025-01-09,2025-01-02,0.0,Not required,Not required yet,100,7,5,32.6,28.4,Competitor B,Lost
+TND-0085,OPP-0105,GeM,Law Enforcement,2025-01-14,2025-01-04,0.23,Submitted,Issued,100,4,3,11.5,11.5,Us,Won
+TND-0086,OPP-0106,CPPP,Government,2024-03-29,2024-03-19,0.87,Submitted,Not required yet,100,2,2,43.3,36.8,Competitor E,Lost
+TND-0087,OPP-0107,GeM,Law Enforcement,2024-10-07,2024-09-29,0.72,Submitted,Not required yet,100,7,5,35.8,30.0,Competitor D,Lost
+TND-0088,OPP-0109,Direct RFP,Government,2024-06-23,2024-06-09,0.0,Not required,Issued,100,2,2,15.0,15.0,Us,Won
+TND-0089,OPP-0111,Direct RFP,Enterprise,2024-01-24,2024-01-14,0.0,Not required,Not required yet,100,6,3,19.5,18.2,Competitor D,Lost
+TND-0090,OPP-0112,GeM,Government,2024-12-04,2024-11-22,1.53,Submitted,Not required yet,100,5,1,76.4,75.5,Competitor A,Lost
+TND-0091,OPP-0113,CPPP,Government,2025-12-10,2025-12-03,0.6,Submitted,Not required yet,90,2,1,,,,Not yet submitted
+TND-0092,OPP-0114,CPPP,Law Enforcement,2026-02-12,2026-02-01,0.18,Requested from Finance,Not required yet,90,4,1,,,,Not yet submitted
+TND-0093,OPP-0115,GeM,Law Enforcement,2024-11-13,2024-11-06,2.36,Submitted,Issued,100,2,2,117.9,117.9,Us,Won
+TND-0094,OPP-0116,Direct RFP,Law Enforcement,2025-12-10,2025-11-29,0.0,Not required,Not required yet,40,7,1,,,,Not yet submitted
+TND-0095,OPP-0117,GeM,Government,2024-10-09,2024-09-27,0.52,Submitted,Not required yet,100,7,3,25.9,22.6,Competitor E,Lost
+TND-0096,OPP-0118,GeM,Government,2026-04-06,2026-03-27,3.18,Pending,Not required yet,90,7,5,,,,Not yet submitted
+TND-0097,OPP-0119,CPPP,Government,2025-05-21,2025-05-10,0.44,Submitted,Not required yet,100,2,2,22.1,19.4,Competitor C,Lost
+TND-0098,OPP-0120,CPPP,Law Enforcement,2025-06-02,2025-05-21,0.46,Submitted,Not required yet,100,6,5,23.1,21.4,Competitor B,Lost
+TND-0099,OPP-0121,Direct RFP,Enterprise,2026-04-14,2026-04-04,0.0,Not required,Not required yet,75,5,5,,,,Not yet submitted
+TND-0100,OPP-0123,Direct RFP,Government,2024-11-10,2024-10-26,0.0,Not required,Issued,100,5,5,8.3,8.3,Us,Won
+TND-0101,OPP-0124,Direct RFP,Government,2024-01-09,2023-12-27,0.0,Not required,Not required yet,100,6,5,21.0,18.4,Competitor D,Lost
+TND-0102,OPP-0125,CPPP,Government,2025-06-19,2025-06-04,0.68,Submitted,Not required yet,100,2,2,34.2,31.0,Competitor B,Lost
+TND-0103,OPP-0126,State portal,Law Enforcement,2024-12-10,2024-12-02,0.18,Submitted,Not required yet,100,6,4,9.0,8.1,Competitor A,Lost
+TND-0104,OPP-0127,Direct RFP,Law Enforcement,2026-01-07,2025-12-24,0.0,Not required,Not required yet,100,7,1,,,,Not yet submitted
+TND-0105,OPP-0128,GeM,Defence,2026-01-21,2026-01-08,0.51,Submitted,Not required yet,90,2,1,,,,Not yet submitted
+TND-0106,OPP-0129,Direct RFP,Enterprise,2025-12-16,2025-12-09,0.0,Not required,Not required yet,100,5,2,,,,Not yet submitted
+TND-0107,OPP-0130,CPPP,Defence,2024-06-12,2024-06-03,0.61,Submitted,Not required yet,100,2,2,30.3,30.3,Us,Lost
+TND-0108,OPP-0131,GeM,Law Enforcement,2024-09-15,2024-08-31,0.15,Submitted,Issued,100,5,5,7.3,7.3,Us,Won
+TND-0109,OPP-0132,CPPP,Government,2025-11-20,2025-11-09,0.81,Pending,Not required yet,100,3,2,,,,Not yet submitted
+TND-0110,OPP-0133,GeM,Law Enforcement,2024-01-04,2023-12-23,2.21,Submitted,Not required yet,100,2,2,110.3,106.8,Competitor E,Lost
+TND-0111,OPP-0134,GeM,Law Enforcement,2024-04-15,2024-04-07,0.11,Submitted,Not required yet,100,4,4,5.6,5.6,Us,Lost
+TND-0112,OPP-0135,GeM,Law Enforcement,2024-03-06,2024-02-27,0.78,Submitted,Not required yet,100,5,2,39.1,33.2,Competitor B,Lost
+TND-0113,OPP-0136,Direct RFP,Defence,2025-10-21,2025-10-12,0.0,Not required,Not required yet,100,4,1,41.2,,,Under evaluation
+TND-0114,OPP-0137,GeM,Defence,2024-10-08,2024-09-23,1.53,Submitted,Not required yet,100,6,2,76.3,71.8,Competitor B,Lost
+TND-0115,OPP-0139,Direct RFP,Defence,2026-03-17,2026-03-04,0.0,Not required,Not required yet,60,2,2,,,,Not yet submitted
+TND-0116,OPP-0142,State portal,Government,2025-07-11,2025-06-27,1.05,Submitted,Not required yet,100,3,2,52.6,43.1,Competitor B,Lost
+TND-0117,OPP-0143,GeM,Enterprise,2025-08-27,2025-08-20,0.63,Submitted,Not required yet,100,6,6,31.3,25.0,Competitor C,Lost
+TND-0118,OPP-0145,State portal,Government,2024-11-08,2024-10-28,0.81,Submitted,Not required yet,100,7,2,40.4,38.6,Competitor B,Lost
+TND-0119,OPP-0146,GeM,Law Enforcement,2024-04-09,2024-03-28,0.6,Submitted,Issued,100,6,6,30.1,30.1,Us,Won
+TND-0120,OPP-0147,State portal,Government,2024-07-27,2024-07-20,1.27,Submitted,Not required yet,100,4,3,63.4,56.8,Competitor E,Lost
+TND-0121,OPP-0148,State portal,Law Enforcement,2026-03-09,2026-02-28,0.3,Submitted,Not required yet,75,6,4,,,,Not yet submitted
+TND-0122,OPP-0149,GeM,Defence,2024-01-20,2024-01-13,1.09,Submitted,Not required yet,100,7,1,54.4,49.9,Competitor C,Lost
+TND-0123,OPP-0150,GeM,Law Enforcement,2025-07-25,2025-07-13,0.45,Submitted,Not required yet,100,5,4,22.3,18.6,Competitor C,Lost
+TND-0124,OPP-0151,CPPP,Government,2025-10-14,2025-10-04,1.53,Submitted,Not required yet,100,2,1,76.6,,,Under evaluation
+TND-0125,OPP-0152,GeM,Defence,2025-08-30,2025-08-15,1.99,Submitted,Not required yet,100,5,2,99.4,99.4,Us,Lost
+TND-0126,OPP-0153,CPPP,Government,2025-01-02,2024-12-22,0.39,Submitted,Not required yet,100,6,1,19.3,16.6,Competitor B,Lost
+TND-0127,OPP-0154,Direct RFP,Government,2025-05-30,2025-05-15,0.0,Not required,Not required yet,100,2,1,67.4,60.4,Competitor C,Lost
+TND-0128,OPP-0155,Direct RFP,Defence,2026-03-03,2026-02-17,0.0,Not required,Not required yet,60,7,1,,,,Not yet submitted
+TND-0129,OPP-0156,State portal,Defence,2025-06-29,2025-06-21,1.22,Submitted,Issued,100,5,4,61.1,61.1,Us,Won
+TND-0130,OPP-0157,Direct RFP,Law Enforcement,2024-04-05,2024-03-29,0.0,Not required,Issued,100,4,4,129.6,129.6,Us,Won
+TND-0131,OPP-0158,GeM,Government,2025-07-05,2025-06-23,0.74,Submitted,Issued,100,2,1,37.2,37.2,Us,Won
+TND-0132,OPP-0159,Direct RFP,Enterprise,2024-03-18,2024-03-11,0.0,Not required,Not required yet,100,2,1,20.3,18.6,Competitor C,Lost
+TND-0133,OPP-0162,GeM,Law Enforcement,2024-04-27,2024-04-19,0.62,Submitted,Not required yet,100,2,2,31.1,31.1,Us,Lost
+TND-0134,OPP-0163,Direct RFP,Defence,2025-09-15,2025-09-08,0.0,Not required,Not required yet,100,5,3,29.8,23.8,Competitor D,Lost
+TND-0135,OPP-0164,GeM,Law Enforcement,2024-07-26,2024-07-17,1.23,Submitted,Not required yet,100,5,2,61.3,48.6,Competitor C,Lost
+TND-0136,OPP-0165,GeM,Defence,2024-10-19,2024-10-06,0.5,Submitted,Not required yet,100,2,2,24.8,22.1,Competitor D,Lost
+TND-0137,OPP-0168,Direct RFP,Enterprise,2025-06-13,2025-05-30,0.0,Not required,Issued,100,2,2,115.3,115.3,Us,Won
+TND-0138,OPP-0169,CPPP,Law Enforcement,2024-02-01,2024-01-21,0.53,Submitted,Not required yet,100,6,5,26.6,24.4,Competitor B,Lost
+TND-0139,OPP-0171,GeM,Government,2025-09-08,2025-08-30,0.23,Submitted,Not required yet,100,7,7,11.6,9.9,Competitor D,Lost
+TND-0140,OPP-0172,State portal,Defence,2025-09-05,2025-08-22,1.24,Submitted,Issued,100,6,4,61.9,61.9,Us,Won
+TND-0141,OPP-0173,GeM,Government,2024-09-05,2024-08-23,0.42,Submitted,Not required yet,100,6,3,21.0,19.3,Competitor E,Lost
+TND-0142,OPP-0174,State portal,Government,2025-11-23,2025-11-09,0.68,Requested from Finance,Not required yet,40,6,5,,,,Not yet submitted
+TND-0143,OPP-0179,GeM,Law Enforcement,2024-10-13,2024-10-03,1.25,Submitted,Not required yet,100,3,2,62.5,62.5,Us,Lost
+TND-0144,OPP-0180,Direct RFP,Government,2025-12-11,2025-12-03,0.0,Not required,Not required yet,40,2,2,,,,Not yet submitted
+TND-0145,OPP-0181,CPPP,Law Enforcement,2024-11-23,2024-11-08,1.0,Submitted,Not required yet,100,2,2,49.8,40.7,Competitor D,Lost
+TND-0146,OPP-0183,State portal,Law Enforcement,2025-10-29,2025-10-15,0.37,Submitted,Not required yet,100,7,3,18.5,,,Under evaluation
+TND-0147,OPP-0184,GeM,Government,2025-03-09,2025-02-26,0.51,Submitted,Not required yet,100,7,5,25.6,22.2,Competitor A,Lost
+TND-0148,OPP-0185,GeM,Government,2025-05-22,2025-05-13,0.4,Submitted,Not required yet,100,4,4,19.8,19.6,Competitor C,Lost
+TND-0149,OPP-0186,GeM,Government,2024-05-23,2024-05-10,0.63,Submitted,Issued,100,2,2,31.5,31.5,Us,Won
+TND-0150,OPP-0188,Direct RFP,Law Enforcement,2025-10-27,2025-10-14,0.0,Not required,Not required yet,100,5,4,73.3,,,Under evaluation
+TND-0151,OPP-0189,Direct RFP,Government,2025-07-02,2025-06-17,0.0,Not required,Issued,100,6,2,35.9,35.9,Us,Won
+TND-0152,OPP-0190,CPPP,Government,2024-06-25,2024-06-10,0.13,Submitted,Not required yet,100,4,2,6.5,6.5,Us,Lost
+TND-0153,OPP-0192,CPPP,Law Enforcement,2026-01-02,2025-12-21,1.27,Requested from Finance,Not required yet,75,4,4,,,,Not yet submitted
+TND-0154,OPP-0194,Direct RFP,Government,2025-12-30,2025-12-18,0.0,Not required,Not required yet,40,6,4,,,,Not yet submitted
+TND-0155,OPP-0195,State portal,Government,2025-01-04,2024-12-28,10.19,Submitted,Issued,100,4,4,509.5,509.5,Us,Won
+TND-0156,OPP-0196,GeM,Government,2024-08-27,2024-08-15,1.09,Submitted,Not required yet,100,5,1,54.3,50.4,Competitor C,Lost
+TND-0157,OPP-0197,GeM,Defence,2023-11-25,2023-11-16,1.34,Submitted,Not required yet,100,5,1,67.0,54.8,Competitor C,Lost
+TND-0158,OPP-0200,GeM,Government,2025-12-29,2025-12-17,0.58,Requested from Finance,Not required yet,40,2,1,,,,Not yet submitted
+TND-0159,OPP-0201,CPPP,Defence,2024-07-26,2024-07-19,0.29,Submitted,Not required yet,100,7,6,14.3,13.6,Competitor B,Lost
+TND-0160,OPP-0203,Direct RFP,Defence,2023-12-19,2023-12-11,0.0,Not required,Not required yet,100,2,1,24.5,24.3,Competitor D,Lost
+TND-0161,OPP-0204,State portal,Government,2025-07-22,2025-07-07,0.94,Submitted,Issued,100,5,4,46.8,46.8,Us,Won
+TND-0162,OPP-0205,State portal,Government,2024-10-03,2024-09-26,1.74,Submitted,Issued,100,6,2,86.8,86.8,Us,Won
+TND-0163,OPP-0206,State portal,Government,2025-02-11,2025-01-28,0.19,Submitted,Not required yet,100,4,4,9.3,8.8,Competitor D,Lost
+TND-0164,OPP-0208,Direct RFP,Defence,2025-01-17,2025-01-08,0.0,Not required,Not required yet,100,7,6,7.9,7.5,Competitor E,Lost
+TND-0165,OPP-0210,State portal,Government,2025-09-25,2025-09-13,1.89,Submitted,Not required yet,100,5,2,94.6,90.1,Competitor E,Lost
+TND-0166,OPP-0211,Direct RFP,Defence,2024-09-21,2024-09-13,0.0,Not required,Issued,100,4,2,46.2,46.2,Us,Won
+TND-0167,OPP-0212,State portal,Government,2025-02-12,2025-02-03,0.42,Submitted,Not required yet,100,2,2,20.8,19.6,Competitor B,Lost
+TND-0168,OPP-0213,GeM,Law Enforcement,2024-10-09,2024-09-27,0.42,Submitted,Issued,100,6,1,20.8,20.8,Us,Won
+TND-0169,OPP-0214,Direct RFP,Law Enforcement,2025-02-02,2025-01-26,0.0,Not required,Not required yet,100,3,1,71.1,70.1,Competitor D,Lost
+TND-0170,OPP-0215,GeM,Government,2024-08-29,2024-08-17,0.53,Submitted,Issued,100,2,1,26.5,26.5,Us,Won
+TND-0171,OPP-0216,State portal,Law Enforcement,2024-12-10,2024-11-29,0.8,Submitted,Not required yet,100,4,4,40.0,40.0,Us,Lost
+TND-0172,OPP-0217,CPPP,Government,2024-10-23,2024-10-09,0.35,Submitted,Not required yet,100,6,3,17.7,15.2,Competitor D,Lost
+TND-0173,OPP-0221,Direct RFP,Government,2024-12-28,2024-12-14,0.0,Not required,Not required yet,100,5,2,10.7,8.6,Competitor A,Lost
+TND-0174,OPP-0222,State portal,Defence,2025-04-16,2025-04-01,0.39,Submitted,Issued,100,5,1,19.6,19.6,Us,Won
+TND-0175,OPP-0225,Direct RFP,Law Enforcement,2024-07-16,2024-07-04,0.0,Not required,Not required yet,100,7,6,31.7,30.4,Competitor A,Lost
+TND-0176,OPP-0226,GeM,Government,2025-11-22,2025-11-14,1.26,Submitted,Not required yet,90,3,2,,,,Not yet submitted
+TND-0177,OPP-0227,GeM,Government,2026-01-03,2025-12-27,0.63,Submitted,Not required yet,100,3,1,,,,Not yet submitted
+TND-0178,OPP-0228,CPPP,Defence,2025-11-14,2025-11-07,0.21,Submitted,Not required yet,100,4,2,10.6,,,Under evaluation
+TND-0179,OPP-0229,GeM,Government,2025-07-22,2025-07-07,0.7,Submitted,Issued,100,2,2,34.9,34.9,Us,Won
+TND-0180,OPP-0230,GeM,Law Enforcement,2024-02-01,2024-01-24,0.63,Submitted,Not required yet,100,2,1,31.7,28.9,Competitor D,Lost
+TND-0181,OPP-0232,CPPP,Defence,2025-04-27,2025-04-18,0.91,Submitted,Not required yet,100,6,5,45.6,42.3,Competitor B,Lost
+TND-0182,OPP-0233,CPPP,Government,2025-02-26,2025-02-16,0.2,Submitted,Issued,100,4,3,10.1,10.1,Us,Won
+TND-0183,OPP-0234,State portal,Government,2026-01-15,2026-01-03,0.65,Submitted,Not required yet,40,4,1,,,,Not yet submitted
+TND-0184,OPP-0235,Direct RFP,Enterprise,2025-11-14,2025-11-07,0.0,Not required,Not required yet,100,5,1,151.7,,,Under evaluation
+TND-0185,OPP-0236,Direct RFP,Defence,2024-03-14,2024-03-01,0.0,Not required,Issued,100,6,5,35.4,35.4,Us,Won
+TND-0186,OPP-0238,Direct RFP,Law Enforcement,2024-01-31,2024-01-17,0.0,Not required,Not required yet,100,2,2,17.5,15.9,Competitor B,Lost
+TND-0187,OPP-0239,GeM,Defence,2025-03-07,2025-02-25,1.67,Submitted,Issued,100,2,2,83.4,83.4,Us,Won
+TND-0188,OPP-0240,Direct RFP,Law Enforcement,2024-05-28,2024-05-19,0.0,Not required,Not required yet,100,4,2,26.9,25.5,Competitor E,Lost
+TND-0189,OPP-0241,Direct RFP,Law Enforcement,2023-12-09,2023-11-28,0.0,Not required,Not required yet,100,6,5,60.2,59.2,Competitor A,Lost
+TND-0190,OPP-0243,State portal,Defence,2025-09-01,2025-08-19,0.46,Submitted,Not required yet,100,3,2,23.1,18.1,Competitor A,Lost
+TND-0191,OPP-0244,Direct RFP,Enterprise,2026-03-13,2026-03-04,0.0,Not required,Not required yet,75,5,3,,,,Not yet submitted
+TND-0192,OPP-0245,CPPP,Government,2024-04-13,2024-04-01,0.07,Submitted,Not required yet,100,3,1,3.6,2.9,Competitor C,Lost
+TND-0193,OPP-0246,CPPP,Government,2025-11-28,2025-11-15,0.43,Submitted,Not required yet,60,5,4,,,,Not yet submitted
+TND-0194,OPP-0247,CPPP,Government,2025-09-06,2025-08-22,0.37,Submitted,Not required yet,100,4,3,18.4,14.8,Competitor A,Lost
+TND-0195,OPP-0248,GeM,Defence,2024-06-09,2024-05-31,0.18,Submitted,Not required yet,100,6,6,9.0,7.2,Competitor C,Lost
+TND-0196,OPP-0250,GeM,Enterprise,2024-12-01,2024-11-21,0.97,Submitted,Not required yet,100,7,7,48.4,46.8,Competitor C,Lost
+TND-0197,OPP-0251,CPPP,Law Enforcement,2024-07-09,2024-06-27,1.35,Submitted,Issued,100,4,1,67.3,67.3,Us,Won
+TND-0198,OPP-0254,GeM,Government,2024-08-02,2024-07-26,0.89,Submitted,Issued,100,2,1,44.5,44.5,Us,Won
+TND-0199,OPP-0255,CPPP,Law Enforcement,2024-02-27,2024-02-17,0.47,Submitted,Not required yet,100,7,1,23.7,18.7,Competitor C,Lost
+TND-0200,OPP-0256,Direct RFP,Government,2025-07-22,2025-07-09,0.0,Not required,Not required yet,100,6,5,19.7,18.0,Competitor B,Lost
+TND-0201,OPP-0257,Direct RFP,Government,2025-07-04,2025-06-27,0.0,Not required,Issued,100,3,1,16.1,16.1,Us,Won
+TND-0202,OPP-0258,CPPP,Government,2024-02-22,2024-02-08,0.93,Submitted,Not required yet,100,2,1,46.4,40.5,Competitor C,Lost
+TND-0203,OPP-0259,Direct RFP,Government,2024-11-26,2024-11-15,0.0,Not required,Not required yet,100,6,6,26.2,26.2,Us,Lost
+TND-0204,OPP-0260,State portal,Law Enforcement,2024-03-03,2024-02-17,0.74,Submitted,Not required yet,100,5,5,37.2,32.0,Competitor E,Lost
+TND-0205,OPP-0262,State portal,Law Enforcement,2023-12-15,2023-12-06,2.68,Submitted,Not required yet,100,4,1,134.0,132.1,Competitor B,Lost
+TND-0206,OPP-0264,GeM,Law Enforcement,2025-10-09,2025-09-26,3.06,Submitted,Not required yet,100,6,3,152.9,146.3,Competitor E,Lost
+TND-0207,OPP-0265,Direct RFP,Law Enforcement,2025-03-28,2025-03-21,0.0,Not required,Issued,100,5,2,6.3,6.3,Us,Won
+TND-0208,OPP-0266,GeM,Law Enforcement,2025-03-17,2025-03-08,0.62,Submitted,Not required yet,100,5,1,30.9,29.1,Competitor B,Lost
+TND-0209,OPP-0267,CPPP,Defence,2026-01-15,2025-12-31,1.33,Submitted,Not required yet,75,5,4,,,,Not yet submitted
+TND-0210,OPP-0269,Direct RFP,Enterprise,2024-05-28,2024-05-19,0.0,Not required,Not required yet,100,2,1,15.9,15.1,Competitor A,Lost
+TND-0211,OPP-0272,GeM,Law Enforcement,2025-05-15,2025-05-07,0.32,Submitted,Issued,100,2,2,16.2,16.2,Us,Won
+TND-0212,OPP-0273,Direct RFP,Government,2025-11-11,2025-10-27,0.0,Not required,Not required yet,100,3,1,44.5,,,Under evaluation
+TND-0213,OPP-0276,State portal,Government,2025-09-11,2025-08-29,1.1,Submitted,Issued,100,3,3,54.8,54.8,Us,Won
+TND-0214,OPP-0277,GeM,Government,2026-02-08,2026-01-30,1.07,Submitted,Not required yet,100,2,1,,,,Not yet submitted
+TND-0215,OPP-0278,GeM,Defence,2024-11-28,2024-11-14,0.49,Submitted,Issued,100,6,6,24.7,24.7,Us,Won
+TND-0216,OPP-0280,Direct RFP,Defence,2024-10-09,2024-10-01,0.0,Not required,Not required yet,100,7,4,67.7,58.8,Competitor D,Lost
+TND-0217,OPP-0281,State portal,Defence,2026-02-16,2026-02-06,0.68,Requested from Finance,Not required yet,100,2,1,,,,Not yet submitted
+TND-0218,OPP-0282,State portal,Defence,2024-05-10,2024-04-26,0.96,Submitted,Not required yet,100,4,4,47.9,43.9,Competitor C,Lost
+TND-0219,OPP-0283,State portal,Law Enforcement,2024-03-31,2024-03-18,2.16,Submitted,Not required yet,100,7,5,108.0,102.1,Competitor A,Lost
+TND-0220,OPP-0284,CPPP,Law Enforcement,2024-09-09,2024-08-28,0.23,Submitted,Not required yet,100,2,1,11.4,10.8,Competitor A,Lost
+TND-0221,OPP-0285,Direct RFP,Enterprise,2026-04-13,2026-04-03,0.0,Not required,Not required yet,40,6,5,,,,Not yet submitted
+TND-0222,OPP-0286,CPPP,Government,2023-12-02,2023-11-23,0.42,Submitted,Issued,100,6,5,21.1,21.1,Us,Won
+TND-0223,OPP-0287,CPPP,Law Enforcement,2025-06-29,2025-06-20,1.06,Submitted,Issued,100,5,5,52.9,52.9,Us,Won
+TND-0224,OPP-0289,Direct RFP,Defence,2025-07-20,2025-07-09,0.0,Not required,Issued,100,4,1,43.4,43.4,Us,Won
+TND-0225,OPP-0290,CPPP,Defence,2025-10-13,2025-10-04,0.9,Submitted,Issued,100,6,2,44.8,44.8,Us,Won
+TND-0226,OPP-0291,GeM,Government,2024-03-07,2024-02-29,1.42,Submitted,Issued,100,3,1,71.2,71.2,Us,Won
+TND-0227,OPP-0292,State portal,Law Enforcement,2024-06-30,2024-06-19,0.39,Submitted,Not required yet,100,6,5,19.7,16.4,Competitor D,Lost
+TND-0228,OPP-0293,State portal,Government,2025-12-13,2025-12-03,0.62,Submitted,Not required yet,60,7,1,,,,Not yet submitted
+TND-0229,OPP-0294,Direct RFP,Enterprise,2025-10-19,2025-10-05,0.0,Not required,Not required yet,100,2,2,40.3,,,Under evaluation
+TND-0230,OPP-0295,Direct RFP,Law Enforcement,2026-05-16,2026-05-01,0.0,Not required,Not required yet,40,7,1,,,,Not yet submitted
+TND-0231,OPP-0297,Direct RFP,Enterprise,2024-12-08,2024-11-28,0.0,Not required,Issued,100,4,1,24.9,24.9,Us,Won
+TND-0232,OPP-0298,Direct RFP,Law Enforcement,2023-12-16,2023-12-09,0.0,Not required,Not required yet,100,7,2,106.1,98.7,Competitor E,Lost
+TND-0233,OPP-0299,GeM,Law Enforcement,2025-10-17,2025-10-10,0.44,Submitted,Not required yet,100,7,3,21.8,18.1,Competitor B,Lost
+TND-0234,OPP-0300,CPPP,Government,2024-07-30,2024-07-21,1.99,Submitted,Not required yet,100,3,3,99.3,97.8,Competitor D,Lost
+TND-0235,OPP-0301,Direct RFP,Government,2024-02-27,2024-02-15,0.0,Not required,Issued,100,5,2,76.9,76.9,Us,Won
+TND-0236,OPP-0302,State portal,Defence,2025-10-06,2025-09-26,0.53,Submitted,Not required yet,100,3,1,26.6,23.1,Competitor D,Lost
+TND-0237,OPP-0303,State portal,Law Enforcement,2025-10-06,2025-09-28,1.37,Submitted,Issued,100,6,4,68.6,68.6,Us,Won
+TND-0238,OPP-0305,GeM,Government,2024-11-01,2024-10-19,0.47,Submitted,Issued,100,2,2,23.6,23.6,Us,Won
+TND-0239,OPP-0309,Direct RFP,Defence,2024-06-09,2024-06-02,0.0,Not required,Not required yet,100,3,2,15.5,12.1,Competitor E,Lost
+TND-0240,OPP-0310,Direct RFP,Law Enforcement,2025-12-22,2025-12-08,0.0,Not required,Not required yet,90,3,2,,,,Not yet submitted
+TND-0241,OPP-0311,GeM,Enterprise,2024-04-16,2024-04-08,0.71,Submitted,Issued,100,5,5,35.3,35.3,Us,Won
+TND-0242,OPP-0312,Direct RFP,Defence,2023-12-11,2023-12-02,0.0,Not required,Issued,100,3,1,45.9,45.9,Us,Won
+TND-0243,OPP-0313,Direct RFP,Enterprise,2025-10-21,2025-10-13,0.0,Not required,Not required yet,100,7,4,29.8,24.4,Competitor D,Lost
+TND-0244,OPP-0314,GeM,Government,2024-06-02,2024-05-22,1.05,Submitted,Issued,100,5,4,52.4,52.4,Us,Won
+TND-0245,OPP-0315,GeM,Government,2025-02-23,2025-02-14,1.05,Submitted,Issued,100,2,1,52.4,52.4,Us,Won
+TND-0246,OPP-0316,State portal,Government,2024-02-17,2024-02-02,0.62,Submitted,Not required yet,100,2,2,31.0,26.1,Competitor C,Lost
+TND-0247,OPP-0317,GeM,Law Enforcement,2024-07-21,2024-07-12,0.64,Submitted,Not required yet,100,6,2,31.8,27.8,Competitor C,Lost
+TND-0248,OPP-0318,GeM,Enterprise,2025-09-20,2025-09-10,0.4,Submitted,Issued,100,2,1,20.2,20.2,Us,Won
+TND-0249,OPP-0321,Direct RFP,Government,2026-04-19,2026-04-12,0.0,Not required,Not required yet,75,5,4,,,,Not yet submitted
+TND-0250,OPP-0322,GeM,Government,2024-01-21,2024-01-08,0.76,Submitted,Not required yet,100,4,4,38.0,38.0,Us,Lost
+TND-0251,OPP-0323,CPPP,Law Enforcement,2023-11-30,2023-11-17,1.1,Submitted,Not required yet,100,2,1,54.9,47.9,Competitor A,Lost
+TND-0252,OPP-0325,GeM,Law Enforcement,2025-01-10,2024-12-28,1.61,Submitted,Not required yet,100,6,3,80.5,72.7,Competitor C,Lost
+TND-0253,OPP-0326,State portal,Government,2024-12-26,2024-12-15,0.44,Submitted,Not required yet,100,2,2,21.9,18.7,Competitor E,Lost
+TND-0254,OPP-0327,Direct RFP,Government,2024-08-07,2024-07-31,0.0,Not required,Issued,100,7,4,24.2,24.2,Us,Won
+TND-0255,OPP-0328,GeM,Government,2024-06-04,2024-05-24,0.44,Submitted,Not required yet,100,5,5,21.9,21.9,Us,Lost
+TND-0256,OPP-0329,GeM,Government,2025-04-10,2025-03-28,0.48,Submitted,Not required yet,100,7,3,24.2,20.2,Competitor C,Lost
+TND-0257,OPP-0330,CPPP,Law Enforcement,2023-12-16,2023-12-03,0.56,Submitted,Not required yet,100,4,2,28.1,26.3,Competitor B,Lost
+TND-0258,OPP-0331,State portal,Defence,2025-02-11,2025-02-02,0.86,Submitted,Not required yet,100,3,2,43.1,35.0,Competitor C,Lost
+TND-0259,OPP-0333,GeM,Defence,2024-08-26,2024-08-18,0.99,Submitted,Not required yet,100,5,1,49.4,49.0,Competitor E,Lost
+TND-0260,OPP-0334,State portal,Defence,2025-04-29,2025-04-16,2.01,Submitted,Not required yet,100,3,3,100.4,84.5,Competitor D,Lost
+TND-0261,OPP-0335,State portal,Government,2025-07-05,2025-06-20,0.45,Submitted,Not required yet,100,7,6,22.7,19.6,Competitor B,Lost
+TND-0262,OPP-0336,GeM,Government,2025-10-06,2025-09-28,0.91,Submitted,Not required yet,100,4,1,45.5,42.8,Competitor E,Lost
+TND-0263,OPP-0338,CPPP,Government,2024-06-30,2024-06-22,0.4,Submitted,Not required yet,100,7,6,20.1,18.1,Competitor E,Lost
+TND-0264,OPP-0339,GeM,Government,2025-08-08,2025-07-29,0.95,Submitted,Not required yet,100,5,3,47.3,38.6,Competitor A,Lost
+TND-0265,OPP-0341,GeM,Government,2025-07-25,2025-07-12,0.7,Submitted,Not required yet,100,7,3,34.9,32.3,Competitor E,Lost
+TND-0266,OPP-0342,GeM,Government,2023-12-14,2023-12-04,0.97,Submitted,Not required yet,100,3,1,48.7,44.5,Competitor E,Lost
+TND-0267,OPP-0343,Direct RFP,Law Enforcement,2025-02-05,2025-01-27,0.0,Not required,Not required yet,100,5,3,33.6,33.6,Us,Lost
+TND-0268,OPP-0344,Direct RFP,Government,2025-11-12,2025-11-02,0.0,Not required,Not required yet,100,4,2,14.3,,,Under evaluation
+TND-0269,OPP-0345,Direct RFP,Law Enforcement,2026-01-07,2025-12-31,0.0,Not required,Not required yet,60,3,1,,,,Not yet submitted
+TND-0270,OPP-0346,Direct RFP,Law Enforcement,2026-04-30,2026-04-15,0.0,Not required,Not required yet,90,7,4,,,,Not yet submitted
+TND-0271,OPP-0348,GeM,Law Enforcement,2024-03-01,2024-02-19,0.28,Submitted,Not required yet,100,4,3,13.9,13.9,Us,Lost
+TND-0272,OPP-0349,Direct RFP,Law Enforcement,2025-10-03,2025-09-22,0.0,Not required,Not required yet,100,7,4,29.0,,,Under evaluation
+TND-0273,OPP-0350,GeM,Law Enforcement,2025-11-10,2025-10-30,0.11,Submitted,Not required yet,100,5,3,5.5,,,Under evaluation
+TND-0274,OPP-0355,Direct RFP,Government,2024-05-07,2024-04-24,0.0,Not required,Not required yet,100,4,3,66.8,66.8,Us,Lost
+TND-0275,OPP-0356,Direct RFP,Enterprise,2024-09-23,2024-09-12,0.0,Not required,Not required yet,100,5,4,29.5,29.5,Us,Lost
+TND-0276,OPP-0357,State portal,Defence,2025-01-24,2025-01-09,0.26,Submitted,Issued,100,7,4,13.1,13.1,Us,Won
+TND-0277,OPP-0358,Direct RFP,Defence,2023-12-20,2023-12-09,0.0,Not required,Not required yet,100,5,2,48.5,40.3,Competitor B,Lost
+TND-0278,OPP-0359,State portal,Law Enforcement,2025-08-25,2025-08-13,0.27,Submitted,Issued,100,3,2,13.6,13.6,Us,Won
+TND-0279,OPP-0360,State portal,Law Enforcement,2025-06-30,2025-06-23,2.48,Submitted,Not required yet,100,2,2,123.8,112.5,Competitor B,Lost
+TND-0280,OPP-0361,Direct RFP,Government,2025-03-01,2025-02-17,0.0,Not required,Not required yet,100,4,2,100.8,90.9,Competitor B,Lost
+TND-0281,OPP-0362,State portal,Government,2024-12-28,2024-12-19,0.64,Submitted,Issued,100,6,3,31.8,31.8,Us,Won
+TND-0282,OPP-0363,CPPP,Government,2025-10-08,2025-09-27,2.28,Submitted,Not required yet,100,6,4,113.9,,,Under evaluation
+TND-0283,OPP-0364,CPPP,Defence,2025-08-19,2025-08-09,0.32,Submitted,Not required yet,100,2,1,15.8,15.6,Competitor D,Lost
+TND-0284,OPP-0365,GeM,Government,2025-09-03,2025-08-22,1.63,Submitted,Not required yet,100,4,1,81.7,66.4,Competitor C,Lost
+TND-0285,OPP-0366,GeM,Law Enforcement,2025-12-09,2025-11-28,0.16,Submitted,Not required yet,75,3,3,,,,Not yet submitted
+TND-0286,OPP-0367,Direct RFP,Government,2024-02-01,2024-01-23,0.0,Not required,Not required yet,100,6,4,22.6,18.7,Competitor C,Lost
+TND-0287,OPP-0368,GeM,Defence,2025-05-27,2025-05-15,0.69,Submitted,Issued,100,4,3,34.5,34.5,Us,Won
+TND-0288,OPP-0369,CPPP,Law Enforcement,2025-11-12,2025-10-29,0.71,Submitted,Not required yet,100,7,5,35.5,,,Under evaluation
+TND-0289,OPP-0370,Direct RFP,Enterprise,2024-02-15,2024-02-01,0.0,Not required,Issued,100,3,1,25.1,25.1,Us,Won
+TND-0290,OPP-0371,Direct RFP,Enterprise,2025-03-30,2025-03-23,0.0,Not required,Not required yet,100,7,5,68.3,68.1,Competitor A,Lost
+TND-0291,OPP-0373,CPPP,Defence,2024-08-30,2024-08-18,0.62,Submitted,Not required yet,100,5,2,31.1,31.1,Us,Lost
+TND-0292,OPP-0374,GeM,Defence,2024-06-12,2024-06-04,0.96,Submitted,Issued,100,2,2,48.0,48.0,Us,Won
+TND-0293,OPP-0375,CPPP,Defence,2024-04-10,2024-04-02,1.27,Submitted,Issued,100,5,5,63.3,63.3,Us,Won
+TND-0294,OPP-0376,GeM,Defence,2025-04-13,2025-04-01,1.13,Submitted,Not required yet,100,4,3,56.5,46.2,Competitor C,Lost
+TND-0295,OPP-0380,CPPP,Law Enforcement,2024-01-23,2024-01-08,0.87,Submitted,Not required yet,100,5,4,43.3,43.0,Competitor B,Lost
+TND-0296,OPP-0381,Direct RFP,Enterprise,2024-07-31,2024-07-17,0.0,Not required,Not required yet,100,4,1,26.1,25.6,Competitor A,Lost
+TND-0297,OPP-0382,Direct RFP,Government,2024-11-15,2024-11-05,0.0,Not required,Issued,100,5,2,130.8,130.8,Us,Won
+TND-0298,OPP-0383,Direct RFP,Government,2026-01-23,2026-01-11,0.0,Not required,Not required yet,60,7,2,,,,Not yet submitted
+TND-0299,OPP-0384,State portal,Law Enforcement,2025-06-16,2025-06-03,2.02,Submitted,Not required yet,100,5,4,100.8,89.6,Competitor E,Lost
+TND-0300,OPP-0385,GeM,Government,2024-08-17,2024-08-03,0.51,Submitted,Not required yet,100,5,1,25.7,21.2,Competitor C,Lost
+TND-0301,OPP-0386,Direct RFP,Defence,2024-10-28,2024-10-21,0.0,Not required,Not required yet,100,4,3,145.3,145.1,Competitor A,Lost
+TND-0302,OPP-0387,GeM,Defence,2025-01-25,2025-01-10,1.68,Submitted,Issued,100,5,1,83.8,83.8,Us,Won
+TND-0303,OPP-0388,GeM,Government,2025-04-21,2025-04-09,0.29,Submitted,Issued,100,4,1,14.4,14.4,Us,Won
+TND-0304,OPP-0389,GeM,Law Enforcement,2025-12-14,2025-11-30,0.97,Pending,Not required yet,60,2,1,,,,Not yet submitted
+TND-0305,OPP-0390,CPPP,Law Enforcement,2024-12-04,2024-11-24,0.54,Submitted,Not required yet,100,3,1,27.0,23.1,Competitor A,Lost
+TND-0306,OPP-0391,Direct RFP,Enterprise,2025-11-26,2025-11-16,0.0,Not required,Not required yet,100,2,1,,,,Not yet submitted
+TND-0307,OPP-0392,Direct RFP,Law Enforcement,2024-11-29,2024-11-21,0.0,Not required,Not required yet,100,5,4,12.5,11.3,Competitor D,Lost
+TND-0308,OPP-0393,GeM,Law Enforcement,2025-08-07,2025-07-28,1.11,Submitted,Not required yet,100,2,2,55.5,45.9,Competitor C,Lost
+TND-0309,OPP-0394,Direct RFP,Enterprise,2025-05-14,2025-05-05,0.0,Not required,Not required yet,100,4,4,72.1,62.3,Competitor D,Lost
+TND-0310,OPP-0395,GeM,Enterprise,2024-09-17,2024-09-08,0.14,Submitted,Not required yet,100,7,5,7.2,5.7,Competitor A,Lost
+TND-0311,OPP-0396,Direct RFP,Government,2025-10-08,2025-09-26,0.0,Not required,Not required yet,100,5,2,15.0,,,Under evaluation
+TND-0312,OPP-0397,GeM,Government,2024-08-07,2024-07-28,0.08,Submitted,Not required yet,100,6,2,4.1,3.5,Competitor A,Lost
+TND-0313,OPP-0398,Direct RFP,Government,2025-07-15,2025-07-01,0.0,Not required,Not required yet,100,3,1,36.6,29.9,Competitor E,Lost
+TND-0314,OPP-0400,State portal,Government,2024-04-04,2024-03-26,1.4,Submitted,Not required yet,100,3,1,70.2,69.8,Competitor E,Lost
+TND-0315,OPP-0401,GeM,Law Enforcement,2024-12-31,2024-12-21,0.72,Submitted,Not required yet,100,4,3,36.2,35.6,Competitor B,Lost
+TND-0316,OPP-0402,Direct RFP,Government,2024-04-09,2024-03-27,0.0,Not required,Not required yet,100,3,1,138.1,115.2,Competitor B,Lost
+TND-0317,OPP-0403,State portal,Law Enforcement,2024-07-15,2024-07-01,0.13,Submitted,Not required yet,100,4,4,6.5,6.5,Us,Lost
+TND-0318,OPP-0404,CPPP,Law Enforcement,2025-08-06,2025-07-23,0.21,Submitted,Not required yet,100,2,1,10.4,9.5,Competitor A,Lost
+TND-0319,OPP-0407,Direct RFP,Government,2025-05-24,2025-05-10,0.0,Not required,Not required yet,100,3,1,43.2,37.7,Competitor E,Lost
+TND-0320,OPP-0408,GeM,Government,2026-01-26,2026-01-16,0.12,Submitted,Not required yet,40,3,1,,,,Not yet submitted
+TND-0321,OPP-0409,Direct RFP,Government,2024-07-04,2024-06-26,0.0,Not required,Not required yet,100,2,2,16.1,13.2,Competitor E,Lost
+TND-0322,OPP-0411,CPPP,Government,2025-08-08,2025-07-24,1.1,Submitted,Not required yet,100,3,3,54.9,54.6,Competitor B,Lost
+TND-0323,OPP-0412,GeM,Enterprise,2025-05-28,2025-05-19,1.14,Submitted,Issued,100,7,6,57.1,57.1,Us,Won
+TND-0324,OPP-0418,Direct RFP,Enterprise,2025-10-24,2025-10-11,0.0,Not required,Issued,100,5,3,24.4,24.4,Us,Won
+TND-0325,OPP-0420,GeM,Defence,2024-02-27,2024-02-13,0.51,Submitted,Not required yet,100,4,2,25.3,24.5,Competitor D,Lost
+TND-0326,OPP-0421,Direct RFP,Enterprise,2026-01-13,2026-01-04,0.0,Not required,Not required yet,60,5,2,,,,Not yet submitted
+TND-0327,OPP-0422,Direct RFP,Government,2024-04-22,2024-04-13,0.0,Not required,Issued,100,7,2,8.3,8.3,Us,Won
+TND-0328,OPP-0423,CPPP,Defence,2025-03-07,2025-02-27,0.33,Submitted,Not required yet,100,7,7,16.7,15.1,Competitor B,Lost
+TND-0329,OPP-0424,Direct RFP,Law Enforcement,2024-04-19,2024-04-08,0.0,Not required,Issued,100,4,2,19.1,19.1,Us,Won
+TND-0330,OPP-0425,State portal,Law Enforcement,2024-05-01,2024-04-22,3.49,Submitted,Not required yet,100,6,6,174.7,174.7,Us,Lost
+TND-0331,OPP-0427,GeM,Enterprise,2025-12-24,2025-12-12,0.21,Submitted,Not required yet,90,3,1,,,,Not yet submitted
+TND-0332,OPP-0428,CPPP,Defence,2025-07-10,2025-06-30,0.8,Submitted,Issued,100,4,3,39.9,39.9,Us,Won
+TND-0333,OPP-0429,GeM,Government,2024-11-30,2024-11-16,0.45,Submitted,Not required yet,100,5,2,22.7,19.0,Competitor B,Lost
+TND-0334,OPP-0430,GeM,Government,2025-10-26,2025-10-19,0.59,Submitted,Not required yet,100,7,3,29.4,23.7,Competitor E,Lost
+TND-0335,OPP-0431,GeM,Defence,2026-01-11,2025-12-31,1.06,Submitted,Not required yet,60,7,1,,,,Not yet submitted
+TND-0336,OPP-0432,GeM,Government,2025-05-03,2025-04-21,1.5,Submitted,Issued,100,7,2,75.0,75.0,Us,Won
+TND-0337,OPP-0433,Direct RFP,Enterprise,2025-11-17,2025-11-02,0.0,Not required,Not required yet,100,4,3,30.5,,,Under evaluation
+TND-0338,OPP-0435,CPPP,Government,2025-06-18,2025-06-10,0.1,Submitted,Issued,100,2,1,4.9,4.9,Us,Won
+TND-0339,OPP-0436,CPPP,Government,2024-10-29,2024-10-22,0.17,Submitted,Not required yet,100,3,3,8.5,7.4,Competitor D,Lost
+TND-0340,OPP-0437,Direct RFP,Enterprise,2026-02-03,2026-01-20,0.0,Not required,Not required yet,75,7,4,,,,Not yet submitted
+TND-0341,OPP-0439,State portal,Law Enforcement,2026-05-11,2026-04-27,0.58,Submitted,Not required yet,75,4,3,,,,Not yet submitted
+TND-0342,OPP-0441,Direct RFP,Enterprise,2024-10-19,2024-10-10,0.0,Not required,Issued,100,2,1,21.4,21.4,Us,Won
+TND-0343,OPP-0442,State portal,Government,2025-11-18,2025-11-07,7.62,Submitted,Not required yet,100,2,1,381.1,,,Under evaluation
+TND-0344,OPP-0443,CPPP,Law Enforcement,2025-07-21,2025-07-09,1.93,Submitted,Not required yet,100,6,3,96.7,93.2,Competitor C,Lost
+TND-0345,OPP-0444,Direct RFP,Law Enforcement,2024-08-20,2024-08-13,0.0,Not required,Issued,100,4,1,40.4,40.4,Us,Won
+TND-0346,OPP-0445,GeM,Law Enforcement,2025-10-27,2025-10-17,0.45,Submitted,Not required yet,100,7,5,22.6,,,Under evaluation
+TND-0347,OPP-0446,GeM,Law Enforcement,2024-01-16,2024-01-04,0.29,Submitted,Not required yet,100,5,2,14.3,13.0,Competitor D,Lost
+TND-0348,OPP-0447,GeM,Law Enforcement,2026-01-23,2026-01-14,0.79,Submitted,Not required yet,60,5,4,,,,Not yet submitted
+TND-0349,OPP-0448,Direct RFP,Law Enforcement,2025-03-22,2025-03-08,0.0,Not required,Not required yet,100,7,1,26.0,20.4,Competitor B,Lost
+TND-0350,OPP-0449,GeM,Defence,2026-03-20,2026-03-11,0.31,Submitted,Not required yet,60,7,5,,,,Not yet submitted
+TND-0351,OPP-0450,State portal,Government,2024-02-02,2024-01-20,0.23,Submitted,Not required yet,100,7,4,11.5,10.2,Competitor B,Lost
+TND-0352,OPP-0451,Direct RFP,Defence,2025-12-04,2025-11-21,0.0,Not required,Not required yet,40,6,5,,,,Not yet submitted
+TND-0353,OPP-0452,Direct RFP,Enterprise,2026-02-19,2026-02-10,0.0,Not required,Not required yet,90,5,4,,,,Not yet submitted
+TND-0354,OPP-0453,GeM,Defence,2025-08-03,2025-07-26,0.68,Submitted,Issued,100,3,3,34.2,34.2,Us,Won
+TND-0355,OPP-0455,GeM,Enterprise,2025-06-26,2025-06-13,0.36,Submitted,Not required yet,100,3,3,18.1,16.0,Competitor A,Lost
+TND-0356,OPP-0456,CPPP,Defence,2025-02-28,2025-02-13,0.48,Submitted,Not required yet,100,5,5,24.2,24.2,Us,Lost
+TND-0357,OPP-0458,State portal,Government,2026-03-19,2026-03-06,0.43,Submitted,Not required yet,60,5,5,,,,Not yet submitted
+TND-0358,OPP-0459,State portal,Defence,2025-10-30,2025-10-22,0.43,Submitted,Not required yet,100,3,3,21.5,,,Under evaluation
+TND-0359,OPP-0460,GeM,Law Enforcement,2025-08-24,2025-08-17,0.48,Submitted,Not required yet,100,4,3,23.9,20.4,Competitor A,Lost
+TND-0360,OPP-0461,GeM,Enterprise,2025-03-09,2025-03-02,0.34,Submitted,Not required yet,100,3,1,16.8,13.6,Competitor D,Lost
+TND-0361,OPP-0462,Direct RFP,Government,2025-12-18,2025-12-11,0.0,Not required,Not required yet,75,6,4,,,,Not yet submitted
+TND-0362,OPP-0463,CPPP,Defence,2024-05-15,2024-05-01,0.33,Submitted,Not required yet,100,4,3,16.6,16.6,Us,Lost
+TND-0363,OPP-0465,GeM,Defence,2024-12-24,2024-12-17,0.31,Submitted,Not required yet,100,2,1,15.6,14.8,Competitor C,Lost
+TND-0364,OPP-0468,Direct RFP,Defence,2025-07-10,2025-06-29,0.0,Not required,Not required yet,100,6,3,24.1,21.5,Competitor E,Lost
+TND-0365,OPP-0469,GeM,Defence,2024-02-16,2024-02-02,0.91,Submitted,Not required yet,100,7,4,45.7,44.0,Competitor A,Lost
+TND-0366,OPP-0471,Direct RFP,Defence,2024-08-12,2024-07-29,0.0,Not required,Issued,100,6,5,42.6,42.6,Us,Won
+TND-0367,OPP-0472,GeM,Government,2024-01-24,2024-01-16,0.75,Submitted,Not required yet,100,4,4,37.4,37.1,Competitor B,Lost
+TND-0368,OPP-0473,Direct RFP,Defence,2025-02-24,2025-02-12,0.0,Not required,Issued,100,5,4,18.2,18.2,Us,Won
+TND-0369,OPP-0474,Direct RFP,Government,2023-12-10,2023-11-28,0.0,Not required,Issued,100,4,1,29.5,29.5,Us,Won
+TND-0370,OPP-0477,CPPP,Government,2024-06-23,2024-06-11,0.25,Submitted,Not required yet,100,5,2,12.4,10.4,Competitor D,Lost
+TND-0371,OPP-0478,GeM,Defence,2025-11-18,2025-11-05,0.53,Submitted,Not required yet,100,3,2,26.3,,,Under evaluation
+TND-0372,OPP-0479,Direct RFP,Law Enforcement,2024-12-25,2024-12-11,0.0,Not required,Not required yet,100,5,4,58.1,53.9,Competitor B,Lost
+TND-0373,OPP-0480,GeM,Defence,2025-12-29,2025-12-17,0.21,Submitted,Not required yet,90,2,1,,,,Not yet submitted
+TND-0374,OPP-0482,GeM,Government,2026-01-05,2025-12-24,0.73,Pending,Not required yet,60,3,2,,,,Not yet submitted
+TND-0375,OPP-0483,State portal,Defence,2023-11-26,2023-11-17,0.29,Submitted,Not required yet,100,2,2,14.4,11.8,Competitor B,Lost
+TND-0376,OPP-0484,Direct RFP,Defence,2025-05-04,2025-04-24,0.0,Not required,Issued,100,7,4,9.7,9.7,Us,Won
+TND-0377,OPP-0485,Direct RFP,Law Enforcement,2026-02-01,2026-01-20,0.0,Not required,Not required yet,100,3,2,,,,Not yet submitted
+TND-0378,OPP-0487,GeM,Government,2024-11-15,2024-11-03,0.41,Submitted,Not required yet,100,6,5,20.6,20.3,Competitor B,Lost
+TND-0379,OPP-0489,CPPP,Law Enforcement,2024-06-25,2024-06-14,0.15,Submitted,Issued,100,4,4,7.7,7.7,Us,Won
+TND-0380,OPP-0490,Direct RFP,Enterprise,2025-10-23,2025-10-11,0.0,Not required,Not required yet,100,3,2,23.4,,,Under evaluation
+TND-0381,OPP-0491,Direct RFP,Defence,2025-08-11,2025-07-31,0.0,Not required,Not required yet,100,7,7,18.9,15.7,Competitor E,Lost
+TND-0382,OPP-0493,State portal,Law Enforcement,2024-05-08,2024-04-25,0.36,Submitted,Not required yet,100,4,2,17.8,16.5,Competitor A,Lost
+TND-0383,OPP-0494,GeM,Government,2025-03-09,2025-02-26,0.67,Submitted,Issued,100,3,2,33.7,33.7,Us,Won
+TND-0384,OPP-0495,Direct RFP,Law Enforcement,2024-05-12,2024-05-01,0.0,Not required,Not required yet,100,5,4,49.6,42.1,Competitor D,Lost
+TND-0385,OPP-0496,GeM,Government,2025-08-14,2025-07-30,0.46,Submitted,Not required yet,100,2,1,22.9,20.8,Competitor E,Lost
+TND-0386,OPP-0497,CPPP,Law Enforcement,2024-01-24,2024-01-12,0.62,Submitted,Not required yet,100,3,3,30.8,24.4,Competitor D,Lost
+TND-0387,OPP-0498,Direct RFP,Defence,2024-04-05,2024-03-22,0.0,Not required,Not required yet,100,3,3,20.0,18.5,Competitor B,Lost
+TND-0388,OPP-0499,State portal,Law Enforcement,2025-02-04,2025-01-20,0.5,Submitted,Issued,100,6,6,24.9,24.9,Us,Won
+TND-0389,OPP-0500,Direct RFP,Government,2025-05-07,2025-04-26,0.0,Not required,Not required yet,100,6,1,121.1,119.4,Competitor D,Lost
+TND-0390,OPP-0501,GeM,Government,2024-02-13,2024-02-05,0.06,Submitted,Issued,100,3,1,3.0,3.0,Us,Won
+TND-0391,OPP-0504,Direct RFP,Enterprise,2024-03-20,2024-03-11,0.0,Not required,Not required yet,100,5,1,29.8,24.2,Competitor B,Lost
+TND-0392,OPP-0505,GeM,Law Enforcement,2024-04-24,2024-04-10,0.89,Submitted,Issued,100,2,2,44.5,44.5,Us,Won
+TND-0393,OPP-0506,GeM,Government,2024-08-15,2024-08-03,0.45,Submitted,Issued,100,6,2,22.5,22.5,Us,Won
+TND-0394,OPP-0507,State portal,Law Enforcement,2024-03-27,2024-03-14,0.36,Submitted,Not required yet,100,7,3,18.2,17.3,Competitor D,Lost
+TND-0395,OPP-0509,CPPP,Defence,2024-03-15,2024-03-06,0.78,Submitted,Not required yet,100,5,2,38.9,37.8,Competitor D,Lost
+TND-0396,OPP-0510,CPPP,Law Enforcement,2024-03-13,2024-03-02,1.06,Submitted,Not required yet,100,3,2,52.8,41.3,Competitor A,Lost
+TND-0397,OPP-0511,CPPP,Government,2025-09-23,2025-09-10,1.12,Submitted,Not required yet,100,5,1,55.9,55.0,Competitor E,Lost
+TND-0398,OPP-0514,State portal,Government,2024-04-21,2024-04-14,0.91,Submitted,Not required yet,100,7,7,45.3,42.0,Competitor B,Lost
+TND-0399,OPP-0515,State portal,Government,2024-01-07,2023-12-26,0.66,Submitted,Issued,100,3,1,32.9,32.9,Us,Won
+TND-0400,OPP-0516,GeM,Enterprise,2026-01-25,2026-01-11,1.08,Submitted,Not required yet,90,2,2,,,,Not yet submitted
+TND-0401,OPP-0517,Direct RFP,Enterprise,2025-11-28,2025-11-18,0.0,Not required,Not required yet,75,7,5,,,,Not yet submitted
+TND-0402,OPP-0518,CPPP,Government,2024-11-19,2024-11-05,1.26,Submitted,Issued,100,7,1,63.2,63.2,Us,Won
+TND-0403,OPP-0519,CPPP,Law Enforcement,2024-09-25,2024-09-17,0.39,Submitted,Issued,100,5,5,19.5,19.5,Us,Won
+TND-0404,OPP-0520,GeM,Government,2026-01-08,2025-12-28,1.14,Requested from Finance,Not required yet,60,3,2,,,,Not yet submitted
+TND-0405,OPP-0523,Direct RFP,Enterprise,2024-03-22,2024-03-09,0.0,Not required,Issued,100,5,2,11.9,11.9,Us,Won
+TND-0406,OPP-0524,Direct RFP,Enterprise,2024-03-08,2024-02-22,0.0,Not required,Not required yet,100,2,2,19.2,16.0,Competitor C,Lost
+TND-0407,OPP-0526,CPPP,Law Enforcement,2025-03-30,2025-03-19,1.11,Submitted,Issued,100,3,1,55.5,55.5,Us,Won
+TND-0408,OPP-0527,State portal,Law Enforcement,2025-12-22,2025-12-13,0.59,Submitted,Not required yet,60,5,2,,,,Not yet submitted
+TND-0409,OPP-0528,State portal,Government,2024-03-09,2024-02-27,0.61,Submitted,Not required yet,100,5,4,30.7,26.1,Competitor D,Lost
+TND-0410,OPP-0529,Direct RFP,Defence,2024-05-19,2024-05-08,0.0,Not required,Not required yet,100,7,2,3.7,3.0,Competitor C,Lost
+TND-0411,OPP-0530,Direct RFP,Enterprise,2025-11-13,2025-10-29,0.0,Not required,Not required yet,100,7,6,52.1,,,Under evaluation
+TND-0412,OPP-0531,GeM,Government,2025-04-01,2025-03-25,1.18,Submitted,Not required yet,100,6,5,58.9,57.7,Competitor B,Lost
+TND-0413,OPP-0532,CPPP,Defence,2025-10-17,2025-10-08,0.12,Submitted,Not required yet,100,7,5,6.1,,,Under evaluation
+TND-0414,OPP-0533,State portal,Government,2025-06-02,2025-05-26,1.97,Submitted,Not required yet,100,5,2,98.3,94.4,Competitor E,Lost
+TND-0415,OPP-0534,CPPP,Law Enforcement,2024-01-12,2023-12-29,1.12,Submitted,Not required yet,100,7,4,56.0,52.6,Competitor B,Lost
+TND-0416,OPP-0535,State portal,Government,2024-03-15,2024-03-05,0.66,Submitted,Not required yet,100,2,1,33.0,29.4,Competitor D,Lost
+TND-0417,OPP-0536,Direct RFP,Enterprise,2025-04-12,2025-04-05,0.0,Not required,Not required yet,100,3,1,68.8,67.6,Competitor D,Lost
+TND-0418,OPP-0537,CPPP,Law Enforcement,2026-03-05,2026-02-21,2.4,Pending,Not required yet,60,6,5,,,,Not yet submitted
+TND-0419,OPP-0538,Direct RFP,Defence,2025-07-01,2025-06-19,0.0,Not required,Not required yet,100,4,2,39.0,34.4,Competitor A,Lost
+TND-0420,OPP-0539,CPPP,Government,2025-04-24,2025-04-15,1.05,Submitted,Issued,100,4,2,52.5,52.5,Us,Won
+TND-0421,OPP-0541,State portal,Law Enforcement,2025-05-26,2025-05-11,1.23,Submitted,Issued,100,3,1,61.4,61.4,Us,Won
+TND-0422,OPP-0542,GeM,Law Enforcement,2024-12-18,2024-12-11,0.49,Submitted,Not required yet,100,3,1,24.3,19.0,Competitor E,Lost
+TND-0423,OPP-0543,Direct RFP,Enterprise,2026-03-13,2026-03-05,0.0,Not required,Not required yet,60,5,2,,,,Not yet submitted
+TND-0424,OPP-0544,GeM,Government,2026-01-14,2026-01-04,0.49,Submitted,Not required yet,90,3,2,,,,Not yet submitted
+TND-0425,OPP-0545,Direct RFP,Enterprise,2025-08-14,2025-08-06,0.0,Not required,Issued,100,7,6,61.7,61.7,Us,Won
+TND-0426,OPP-0547,Direct RFP,Government,2023-12-28,2023-12-21,0.0,Not required,Not required yet,100,5,4,91.3,79.2,Competitor D,Lost
+TND-0427,OPP-0551,Direct RFP,Government,2024-03-09,2024-02-26,0.0,Not required,Not required yet,100,3,2,32.4,31.3,Competitor E,Lost
+TND-0428,OPP-0552,GeM,Defence,2025-08-08,2025-07-28,1.15,Submitted,Not required yet,100,7,6,57.5,45.6,Competitor A,Lost
+TND-0429,OPP-0553,CPPP,Government,2026-02-27,2026-02-18,0.58,Requested from Finance,Not required yet,90,3,1,,,,Not yet submitted
+TND-0430,OPP-0554,GeM,Government,2024-06-29,2024-06-20,0.46,Submitted,Not required yet,100,2,1,23.2,19.3,Competitor D,Lost
+TND-0431,OPP-0556,Direct RFP,Government,2025-06-16,2025-06-08,0.0,Not required,Not required yet,100,6,5,88.7,75.5,Competitor C,Lost
+TND-0432,OPP-0558,CPPP,Defence,2025-04-13,2025-03-30,3.29,Submitted,Issued,100,2,1,164.3,164.3,Us,Won
+TND-0433,OPP-0559,CPPP,Law Enforcement,2026-04-04,2026-03-24,0.4,Submitted,Not required yet,75,7,1,,,,Not yet submitted
+TND-0434,OPP-0560,GeM,Government,2025-08-07,2025-07-25,0.37,Submitted,Issued,100,7,7,18.5,18.5,Us,Won
+TND-0435,OPP-0562,GeM,Law Enforcement,2024-07-03,2024-06-19,1.96,Submitted,Not required yet,100,7,6,97.9,97.1,Competitor B,Lost
+TND-0436,OPP-0563,GeM,Government,2025-07-24,2025-07-10,1.09,Submitted,Issued,100,5,3,54.3,54.3,Us,Won
+TND-0437,OPP-0564,Direct RFP,Defence,2024-08-14,2024-08-05,0.0,Not required,Not required yet,100,5,3,42.5,34.2,Competitor A,Lost
+TND-0438,OPP-0565,State portal,Law Enforcement,2024-11-20,2024-11-08,0.31,Submitted,Issued,100,5,5,15.6,15.6,Us,Won
+TND-0439,OPP-0566,Direct RFP,Law Enforcement,2025-04-14,2025-03-31,0.0,Not required,Not required yet,100,6,2,26.9,26.6,Competitor B,Lost
+TND-0440,OPP-0567,State portal,Government,2024-04-27,2024-04-12,0.53,Submitted,Not required yet,100,7,7,26.5,21.6,Competitor D,Lost
+TND-0441,OPP-0569,State portal,Defence,2025-10-17,2025-10-10,1.24,Submitted,Not required yet,100,3,3,61.8,50.5,Competitor B,Lost
+TND-0442,OPP-0571,GeM,Government,2025-03-06,2025-02-19,0.39,Submitted,Not required yet,100,5,3,19.7,17.2,Competitor D,Lost
+TND-0443,OPP-0573,Direct RFP,Defence,2024-02-28,2024-02-19,0.0,Not required,Issued,100,6,2,164.9,164.9,Us,Won
+TND-0444,OPP-0574,Direct RFP,Defence,2025-09-10,2025-08-31,0.0,Not required,Issued,100,3,2,88.1,88.1,Us,Won
+TND-0445,OPP-0575,GeM,Government,2025-02-04,2025-01-26,2.1,Submitted,Issued,100,2,1,104.8,104.8,Us,Won
+TND-0446,OPP-0576,CPPP,Defence,2024-01-14,2024-01-07,0.48,Submitted,Not required yet,100,2,1,24.0,19.2,Competitor C,Lost
+TND-0447,OPP-0577,GeM,Government,2026-02-06,2026-01-30,0.34,Submitted,Not required yet,75,5,5,,,,Not yet submitted
+TND-0448,OPP-0578,GeM,Government,2024-03-05,2024-02-26,0.45,Submitted,Not required yet,100,7,4,22.5,20.9,Competitor D,Lost
+TND-0449,OPP-0579,GeM,Law Enforcement,2026-01-05,2025-12-29,0.92,Pending,Not required yet,100,5,2,,,,Not yet submitted
+TND-0450,OPP-0580,GeM,Law Enforcement,2024-05-13,2024-05-02,0.15,Submitted,Not required yet,100,2,2,7.5,6.9,Competitor D,Lost
+TND-0451,OPP-0582,Direct RFP,Government,2025-02-19,2025-02-07,0.0,Not required,Issued,100,6,6,39.5,39.5,Us,Won
+TND-0452,OPP-0583,Direct RFP,Government,2025-03-04,2025-02-24,0.0,Not required,Issued,100,5,2,12.7,12.7,Us,Won
+TND-0453,OPP-0584,Direct RFP,Enterprise,2024-03-15,2024-03-02,0.0,Not required,Not required yet,100,3,3,16.9,16.9,Us,Lost
+TND-0454,OPP-0585,State portal,Government,2025-12-07,2025-11-23,0.22,Submitted,Not required yet,40,3,2,,,,Not yet submitted
+TND-0455,OPP-0587,State portal,Law Enforcement,2025-10-25,2025-10-12,0.93,Submitted,Not required yet,100,3,1,46.5,,,Under evaluation
+TND-0456,OPP-0592,Direct RFP,Defence,2025-04-11,2025-03-30,0.0,Not required,Issued,100,7,6,15.4,15.4,Us,Won
+TND-0457,OPP-0593,Direct RFP,Law Enforcement,2024-08-03,2024-07-21,0.0,Not required,Issued,100,6,2,28.9,28.9,Us,Won
+TND-0458,OPP-0594,GeM,Law Enforcement,2026-01-09,2025-12-25,0.73,Pending,Not required yet,75,7,3,,,,Not yet submitted
+TND-0459,OPP-0597,State portal,Government,2024-04-21,2024-04-14,0.58,Submitted,Not required yet,100,5,3,29.2,28.9,Competitor D,Lost
+TND-0460,OPP-0598,Direct RFP,Defence,2024-12-28,2024-12-14,0.0,Not required,Issued,100,6,5,28.0,28.0,Us,Won
+TND-0461,OPP-0599,State portal,Law Enforcement,2024-09-18,2024-09-11,2.51,Submitted,Not required yet,100,6,3,125.3,125.3,Us,Lost
+TND-0462,OPP-0600,Direct RFP,Government,2025-04-13,2025-04-06,0.0,Not required,Not required yet,100,2,2,97.2,94.6,Competitor A,Lost
+TND-0463,OPP-0601,CPPP,Defence,2025-06-11,2025-05-27,0.28,Submitted,Not required yet,100,7,6,14.2,12.4,Competitor A,Lost
+TND-0464,OPP-0602,Direct RFP,Government,2026-03-03,2026-02-19,0.0,Not required,Not required yet,60,2,2,,,,Not yet submitted
+TND-0465,OPP-0603,CPPP,Law Enforcement,2025-01-05,2024-12-27,2.97,Submitted,Issued,100,4,4,148.6,148.6,Us,Won
+TND-0466,OPP-0604,State portal,Defence,2026-01-20,2026-01-11,0.72,Requested from Finance,Not required yet,90,7,2,,,,Not yet submitted
+TND-0467,OPP-0605,State portal,Law Enforcement,2025-11-15,2025-11-01,0.69,Submitted,Not required yet,100,3,2,34.7,,,Under evaluation
+TND-0468,OPP-0606,GeM,Defence,2025-06-29,2025-06-17,0.68,Submitted,Not required yet,100,3,3,33.8,27.7,Competitor A,Lost
+TND-0469,OPP-0607,GeM,Law Enforcement,2025-07-28,2025-07-15,1.01,Submitted,Not required yet,100,2,2,50.7,44.6,Competitor A,Lost
+TND-0470,OPP-0608,GeM,Government,2023-12-23,2023-12-14,0.8,Submitted,Not required yet,100,2,1,39.9,32.5,Competitor D,Lost
+TND-0471,OPP-0609,Direct RFP,Government,2026-01-06,2025-12-28,0.0,Not required,Not required yet,60,6,5,,,,Not yet submitted
+TND-0472,OPP-0612,State portal,Government,2024-12-19,2024-12-11,0.3,Submitted,Issued,100,2,2,14.9,14.9,Us,Won
+TND-0473,OPP-0613,CPPP,Government,2025-01-06,2024-12-30,0.53,Submitted,Issued,100,3,1,26.4,26.4,Us,Won
+TND-0474,OPP-0615,GeM,Defence,2024-01-06,2023-12-24,1.97,Submitted,Not required yet,100,4,2,98.4,84.2,Competitor D,Lost
+TND-0475,OPP-0616,Direct RFP,Government,2024-07-24,2024-07-15,0.0,Not required,Not required yet,100,3,3,2.7,2.4,Competitor E,Lost
+TND-0476,OPP-0619,Direct RFP,Law Enforcement,2025-07-07,2025-06-26,0.0,Not required,Issued,100,3,3,8.0,8.0,Us,Won
+TND-0477,OPP-0620,Direct RFP,Defence,2024-09-12,2024-09-04,0.0,Not required,Not required yet,100,2,2,34.7,30.7,Competitor B,Lost
+TND-0478,OPP-0621,Direct RFP,Enterprise,2025-10-04,2025-09-19,0.0,Not required,Issued,100,6,1,34.0,34.0,Us,Won
+TND-0479,OPP-0623,Direct RFP,Enterprise,2023-12-08,2023-11-28,0.0,Not required,Not required yet,100,4,1,25.6,20.6,Competitor D,Lost
+TND-0480,OPP-0624,Direct RFP,Government,2023-12-06,2023-11-29,0.0,Not required,Not required yet,100,7,1,20.3,18.5,Competitor D,Lost
+TND-0481,OPP-0625,GeM,Defence,2026-03-09,2026-02-27,3.01,Pending,Not required yet,40,6,6,,,,Not yet submitted
+TND-0482,OPP-0627,GeM,Law Enforcement,2024-02-11,2024-02-03,1.19,Submitted,Not required yet,100,3,1,59.7,58.8,Competitor C,Lost
+TND-0483,OPP-0629,GeM,Law Enforcement,2025-11-03,2025-10-19,0.16,Submitted,Not required yet,100,4,1,7.8,,,Under evaluation
+TND-0484,OPP-0630,GeM,Law Enforcement,2024-02-10,2024-01-28,0.34,Submitted,Not required yet,100,6,5,17.0,13.9,Competitor A,Lost
+TND-0485,OPP-0631,Direct RFP,Government,2024-02-23,2024-02-10,0.0,Not required,Not required yet,100,6,3,48.4,43.6,Competitor D,Lost
+TND-0486,OPP-0633,Direct RFP,Defence,2025-07-06,2025-06-28,0.0,Not required,Not required yet,100,2,2,20.7,19.9,Competitor C,Lost
+TND-0487,OPP-0635,GeM,Law Enforcement,2025-11-25,2025-11-12,0.81,Submitted,Not required yet,75,6,2,,,,Not yet submitted
+TND-0488,OPP-0636,CPPP,Defence,2024-11-27,2024-11-18,0.38,Submitted,Not required yet,100,2,2,19.1,18.5,Competitor C,Lost
+TND-0489,OPP-0637,Direct RFP,Enterprise,2024-10-31,2024-10-21,0.0,Not required,Not required yet,100,7,7,99.4,90.0,Competitor B,Lost
+TND-0490,OPP-0638,State portal,Defence,2024-10-26,2024-10-13,0.16,Submitted,Not required yet,100,6,6,8.1,7.0,Competitor E,Lost
+TND-0491,OPP-0639,GeM,Law Enforcement,2024-06-28,2024-06-15,1.36,Submitted,Not required yet,100,4,3,68.0,68.0,Us,Lost
+TND-0492,OPP-0640,GeM,Government,2024-05-31,2024-05-22,0.4,Submitted,Not required yet,100,6,2,19.8,17.5,Competitor C,Lost
+TND-0493,OPP-0642,CPPP,Law Enforcement,2024-05-17,2024-05-08,0.29,Submitted,Not required yet,100,7,6,14.3,11.8,Competitor E,Lost
+TND-0494,OPP-0643,Direct RFP,Enterprise,2024-12-02,2024-11-22,0.0,Not required,Not required yet,100,3,1,46.8,38.5,Competitor E,Lost
+TND-0495,OPP-0644,Direct RFP,Enterprise,2024-08-20,2024-08-13,0.0,Not required,Not required yet,100,4,3,30.2,28.6,Competitor C,Lost
+TND-0496,OPP-0646,CPPP,Law Enforcement,2025-11-12,2025-11-02,1.43,Submitted,Not required yet,100,6,1,71.6,,,Under evaluation
+TND-0497,OPP-0647,Direct RFP,Enterprise,2024-07-04,2024-06-19,0.0,Not required,Not required yet,100,7,5,21.0,18.8,Competitor D,Lost
+TND-0498,OPP-0648,CPPP,Government,2024-11-29,2024-11-15,0.18,Submitted,Issued,100,2,2,9.2,9.2,Us,Won
+TND-0499,OPP-0649,State portal,Law Enforcement,2024-09-07,2024-08-27,0.23,Submitted,Issued,100,5,5,11.6,11.6,Us,Won
+TND-0500,OPP-0650,State portal,Government,2024-01-28,2024-01-19,1.35,Submitted,Issued,100,2,1,67.5,67.5,Us,Won
+TND-0501,OPP-0651,CPPP,Government,2026-03-19,2026-03-12,0.28,Submitted,Not required yet,90,7,4,,,,Not yet submitted
+TND-0502,OPP-0652,CPPP,Defence,2025-01-02,2024-12-24,2.35,Submitted,Not required yet,100,2,1,117.3,112.3,Competitor E,Lost
+TND-0503,OPP-0653,State portal,Government,2025-05-20,2025-05-10,0.21,Submitted,Not required yet,100,2,1,10.3,8.9,Competitor E,Lost
+TND-0504,OPP-0655,State portal,Government,2025-09-12,2025-09-02,1.02,Submitted,Issued,100,4,4,51.2,51.2,Us,Won
+TND-0505,OPP-0656,GeM,Law Enforcement,2024-04-20,2024-04-13,0.83,Submitted,Not required yet,100,2,2,41.3,32.3,Competitor C,Lost
+TND-0506,OPP-0657,State portal,Government,2024-06-10,2024-05-26,0.47,Submitted,Not required yet,100,4,2,23.5,19.7,Competitor A,Lost
+TND-0507,OPP-0659,GeM,Defence,2025-04-20,2025-04-08,0.48,Submitted,Not required yet,100,7,5,23.9,18.7,Competitor B,Lost
+TND-0508,OPP-0660,Direct RFP,Law Enforcement,2024-09-09,2024-08-31,0.0,Not required,Not required yet,100,5,5,47.8,46.9,Competitor A,Lost
+TND-0509,OPP-0661,State portal,Law Enforcement,2025-02-18,2025-02-05,0.98,Submitted,Not required yet,100,2,2,49.1,39.0,Competitor A,Lost
+TND-0510,OPP-0662,GeM,Defence,2024-08-13,2024-08-03,0.68,Submitted,Not required yet,100,5,2,34.2,32.9,Competitor E,Lost
+TND-0511,OPP-0664,GeM,Government,2025-09-15,2025-09-05,0.15,Submitted,Not required yet,100,6,5,7.4,7.4,Us,Lost
+TND-0512,OPP-0665,GeM,Government,2025-09-19,2025-09-09,0.34,Submitted,Not required yet,100,5,2,17.2,16.2,Competitor D,Lost
+TND-0513,OPP-0667,GeM,Defence,2025-02-05,2025-01-28,0.55,Submitted,Issued,100,5,5,27.6,27.6,Us,Won
+TND-0514,OPP-0668,State portal,Government,2025-09-29,2025-09-14,0.78,Submitted,Not required yet,100,7,7,38.8,31.3,Competitor A,Lost
+TND-0515,OPP-0671,GeM,Law Enforcement,2025-05-24,2025-05-11,0.34,Submitted,Issued,100,3,2,16.8,16.8,Us,Won
+TND-0516,OPP-0672,CPPP,Law Enforcement,2025-03-19,2025-03-08,0.4,Submitted,Not required yet,100,3,1,19.9,17.6,Competitor A,Lost
+TND-0517,OPP-0674,Direct RFP,Law Enforcement,2025-11-05,2025-10-21,0.0,Not required,Not required yet,100,2,1,8.7,,,Under evaluation
+TND-0518,OPP-0675,Direct RFP,Law Enforcement,2025-04-28,2025-04-19,0.0,Not required,Issued,100,3,1,58.8,58.8,Us,Won
+TND-0519,OPP-0676,GeM,Defence,2024-11-25,2024-11-15,0.27,Submitted,Issued,100,6,3,13.4,13.4,Us,Won
+TND-0520,OPP-0677,Direct RFP,Law Enforcement,2024-11-01,2024-10-24,0.0,Not required,Not required yet,100,5,5,35.3,33.8,Competitor C,Lost
+TND-0521,OPP-0678,Direct RFP,Defence,2024-10-27,2024-10-20,0.0,Not required,Not required yet,100,4,4,47.8,45.4,Competitor B,Lost
+TND-0522,OPP-0679,Direct RFP,Enterprise,2025-08-17,2025-08-10,0.0,Not required,Not required yet,100,5,4,52.8,46.1,Competitor A,Lost
+TND-0523,OPP-0680,State portal,Defence,2025-08-13,2025-08-04,2.2,Submitted,Not required yet,100,7,1,110.2,95.7,Competitor C,Lost
+TND-0524,OPP-0681,Direct RFP,Law Enforcement,2025-01-18,2025-01-07,0.0,Not required,Not required yet,100,6,2,69.9,63.3,Competitor B,Lost
+TND-0525,OPP-0682,State portal,Defence,2024-05-12,2024-05-03,0.09,Submitted,Issued,100,6,4,4.7,4.7,Us,Won
+TND-0526,OPP-0683,GeM,Defence,2025-02-26,2025-02-18,0.2,Submitted,Not required yet,100,5,4,10.0,10.0,Us,Lost
+TND-0527,OPP-0685,GeM,Government,2025-12-30,2025-12-17,0.35,Pending,Not required yet,100,7,6,,,,Not yet submitted
+TND-0528,OPP-0686,Direct RFP,Enterprise,2023-12-28,2023-12-19,0.0,Not required,Not required yet,100,4,1,63.4,59.5,Competitor A,Lost
+TND-0529,OPP-0687,Direct RFP,Enterprise,2025-02-12,2025-01-31,0.0,Not required,Not required yet,100,7,6,19.6,17.1,Competitor C,Lost
+TND-0530,OPP-0689,GeM,Defence,2025-04-03,2025-03-21,0.32,Submitted,Issued,100,6,2,16.0,16.0,Us,Won
+TND-0531,OPP-0690,Direct RFP,Government,2024-05-23,2024-05-15,0.0,Not required,Not required yet,100,4,2,12.8,11.7,Competitor B,Lost
+TND-0532,OPP-0691,Direct RFP,Government,2024-08-13,2024-07-29,0.0,Not required,Not required yet,100,5,5,12.9,10.7,Competitor D,Lost
+TND-0533,OPP-0692,CPPP,Law Enforcement,2025-06-27,2025-06-17,0.27,Submitted,Not required yet,100,3,3,13.3,11.5,Competitor D,Lost
+TND-0534,OPP-0693,GeM,Defence,2024-06-28,2024-06-21,0.45,Submitted,Not required yet,100,7,7,22.3,19.7,Competitor A,Lost
+TND-0535,OPP-0694,Direct RFP,Defence,2024-10-30,2024-10-21,0.0,Not required,Not required yet,100,7,5,71.8,61.1,Competitor B,Lost
+TND-0536,OPP-0695,GeM,Enterprise,2026-04-13,2026-03-30,0.45,Submitted,Not required yet,100,2,2,,,,Not yet submitted
+TND-0537,OPP-0697,GeM,Defence,2025-03-25,2025-03-14,1.25,Submitted,Not required yet,100,6,1,62.4,62.4,Us,Lost
+TND-0538,OPP-0698,GeM,Government,2025-04-29,2025-04-16,0.56,Submitted,Issued,100,6,4,27.9,27.9,Us,Won
+TND-0539,OPP-0701,Direct RFP,Defence,2024-11-15,2024-11-01,0.0,Not required,Not required yet,100,6,3,29.5,23.0,Competitor E,Lost
+TND-0540,OPP-0702,Direct RFP,Enterprise,2024-08-02,2024-07-18,0.0,Not required,Issued,100,4,3,37.4,37.4,Us,Won
+TND-0541,OPP-0704,Direct RFP,Enterprise,2025-09-29,2025-09-18,0.0,Not required,Not required yet,100,6,1,76.8,,,Under evaluation
+TND-0542,OPP-0705,GeM,Government,2026-03-27,2026-03-12,0.21,Pending,Not required yet,90,3,2,,,,Not yet submitted
+TND-0543,OPP-0706,State portal,Law Enforcement,2024-11-17,2024-11-02,2.37,Submitted,Not required yet,100,4,3,118.6,116.4,Competitor D,Lost
+TND-0544,OPP-0707,Direct RFP,Law Enforcement,2025-07-15,2025-06-30,0.0,Not required,Not required yet,100,5,5,15.8,15.1,Competitor C,Lost
+TND-0545,OPP-0711,Direct RFP,Law Enforcement,2025-10-10,2025-09-25,0.0,Not required,Not required yet,100,5,1,68.7,58.4,Competitor D,Lost
+TND-0546,OPP-0712,GeM,Government,2025-09-12,2025-08-31,0.97,Submitted,Issued,100,4,1,48.5,48.5,Us,Won
+TND-0547,OPP-0713,GeM,Defence,2025-03-13,2025-02-26,1.36,Submitted,Issued,100,3,2,68.2,68.2,Us,Won
+TND-0548,OPP-0715,Direct RFP,Defence,2024-04-10,2024-04-02,0.0,Not required,Not required yet,100,4,1,20.6,20.6,Us,Lost
+TND-0549,OPP-0716,GeM,Government,2025-06-29,2025-06-20,0.58,Submitted,Issued,100,5,4,28.9,28.9,Us,Won
+TND-0550,OPP-0717,Direct RFP,Government,2024-08-20,2024-08-05,0.0,Not required,Not required yet,100,5,5,16.3,14.3,Competitor A,Lost
+TND-0551,OPP-0718,CPPP,Government,2024-12-03,2024-11-24,1.36,Submitted,Not required yet,100,2,2,68.2,66.9,Competitor E,Lost
+TND-0552,OPP-0719,GeM,Government,2024-03-24,2024-03-12,1.0,Submitted,Issued,100,4,1,50.0,50.0,Us,Won
+TND-0553,OPP-0720,Direct RFP,Law Enforcement,2024-05-13,2024-04-28,0.0,Not required,Issued,100,2,1,13.5,13.5,Us,Won
+TND-0554,OPP-0722,GeM,Enterprise,2025-08-19,2025-08-05,1.05,Submitted,Issued,100,4,3,52.7,52.7,Us,Won
+TND-0555,OPP-0723,CPPP,Defence,2024-08-13,2024-08-03,1.02,Submitted,Issued,100,6,5,50.8,50.8,Us,Won
+TND-0556,OPP-0724,CPPP,Government,2025-12-12,2025-12-04,0.88,Requested from Finance,Not required yet,60,7,1,,,,Not yet submitted
+TND-0557,OPP-0725,GeM,Government,2024-04-10,2024-04-03,1.22,Submitted,Not required yet,100,5,1,60.9,59.0,Competitor D,Lost
+TND-0558,OPP-0727,Direct RFP,Enterprise,2024-03-13,2024-03-06,0.0,Not required,Issued,100,3,3,10.7,10.7,Us,Won
+TND-0559,OPP-0729,GeM,Government,2026-05-11,2026-04-28,0.83,Submitted,Not required yet,100,7,3,,,,Not yet submitted
+TND-0560,OPP-0730,CPPP,Government,2025-10-24,2025-10-12,0.14,Submitted,Not required yet,100,2,2,7.0,,,Under evaluation
+TND-0561,OPP-0732,CPPP,Defence,2023-11-29,2023-11-19,1.44,Submitted,Not required yet,100,2,2,71.8,65.6,Competitor B,Lost
+TND-0562,OPP-0733,CPPP,Law Enforcement,2025-03-21,2025-03-10,0.33,Submitted,Not required yet,100,7,4,16.7,16.4,Competitor B,Lost
+TND-0563,OPP-0734,State portal,Law Enforcement,2024-08-15,2024-08-01,0.55,Submitted,Not required yet,100,6,6,27.7,22.0,Competitor D,Lost
+TND-0564,OPP-0735,GeM,Law Enforcement,2024-06-22,2024-06-14,0.35,Submitted,Issued,100,7,5,17.5,17.5,Us,Won
+TND-0565,OPP-0738,CPPP,Government,2025-07-15,2025-07-08,0.62,Submitted,Not required yet,100,3,1,30.8,27.1,Competitor A,Lost
+TND-0566,OPP-0739,GeM,Defence,2024-09-17,2024-09-04,0.94,Submitted,Not required yet,100,7,3,47.2,45.3,Competitor C,Lost
+TND-0567,OPP-0740,GeM,Defence,2026-04-28,2026-04-17,0.64,Submitted,Not required yet,75,2,1,,,,Not yet submitted
+TND-0568,OPP-0741,GeM,Defence,2024-12-25,2024-12-12,0.36,Submitted,Not required yet,100,6,4,18.1,18.1,Us,Lost
+TND-0569,OPP-0742,GeM,Government,2024-03-16,2024-03-04,0.55,Submitted,Issued,100,7,4,27.7,27.7,Us,Won
+TND-0570,OPP-0743,Direct RFP,Government,2024-10-01,2024-09-19,0.0,Not required,Not required yet,100,5,2,28.7,28.0,Competitor C,Lost
+TND-0571,OPP-0744,Direct RFP,Enterprise,2024-03-01,2024-02-21,0.0,Not required,Not required yet,100,2,1,24.6,21.4,Competitor A,Lost
+TND-0572,OPP-0745,Direct RFP,Defence,2024-07-22,2024-07-09,0.0,Not required,Issued,100,4,4,106.4,106.4,Us,Won
+TND-0573,OPP-0747,GeM,Defence,2025-02-05,2025-01-27,0.25,Submitted,Not required yet,100,4,2,12.6,12.6,Us,Lost
+TND-0574,OPP-0748,Direct RFP,Government,2025-11-10,2025-10-29,0.0,Not required,Not required yet,100,2,1,121.6,,,Under evaluation
+TND-0575,OPP-0749,GeM,Defence,2024-06-04,2024-05-24,0.79,Submitted,Not required yet,100,7,4,39.4,36.9,Competitor B,Lost
+TND-0576,OPP-0750,CPPP,Defence,2024-07-23,2024-07-09,1.82,Submitted,Not required yet,100,4,4,90.9,81.8,Competitor C,Lost
+TND-0577,OPP-0754,GeM,Defence,2025-08-25,2025-08-13,0.36,Submitted,Not required yet,100,6,3,18.2,15.5,Competitor E,Lost
+TND-0578,OPP-0755,Direct RFP,Law Enforcement,2024-04-11,2024-03-30,0.0,Not required,Not required yet,100,3,1,93.1,86.0,Competitor B,Lost
+TND-0579,OPP-0758,GeM,Government,2024-03-17,2024-03-02,4.41,Submitted,Issued,100,3,1,220.7,220.7,Us,Won
+TND-0580,OPP-0759,Direct RFP,Government,2023-12-05,2023-11-27,0.0,Not required,Not required yet,100,2,1,19.0,17.1,Competitor A,Lost
+TND-0581,OPP-0761,Direct RFP,Enterprise,2025-04-30,2025-04-18,0.0,Not required,Issued,100,4,2,67.9,67.9,Us,Won
+TND-0582,OPP-0764,GeM,Defence,2025-03-07,2025-02-28,0.4,Submitted,Not required yet,100,3,1,20.1,19.1,Competitor D,Lost
+TND-0583,OPP-0765,Direct RFP,Law Enforcement,2024-11-22,2024-11-13,0.0,Not required,Not required yet,100,5,1,9.6,7.8,Competitor D,Lost
+TND-0584,OPP-0766,Direct RFP,Enterprise,2025-02-08,2025-01-29,0.0,Not required,Not required yet,100,7,7,23.2,22.4,Competitor D,Lost
+TND-0585,OPP-0767,State portal,Law Enforcement,2025-10-12,2025-09-28,0.34,Submitted,Not required yet,100,3,2,17.0,,,Under evaluation
+TND-0586,OPP-0768,Direct RFP,Enterprise,2024-11-23,2024-11-12,0.0,Not required,Issued,100,5,5,10.0,10.0,Us,Won
+TND-0587,OPP-0769,GeM,Government,2025-10-20,2025-10-08,0.86,Submitted,Not required yet,100,7,5,43.1,,,Under evaluation
+TND-0588,OPP-0770,GeM,Law Enforcement,2024-04-20,2024-04-08,1.04,Submitted,Issued,100,7,5,52.0,52.0,Us,Won
+TND-0589,OPP-0771,Direct RFP,Government,2025-11-06,2025-10-26,0.0,Not required,Not required yet,100,3,1,130.7,,,Under evaluation
+TND-0590,OPP-0773,CPPP,Government,2024-07-09,2024-06-27,1.76,Submitted,Issued,100,3,1,88.0,88.0,Us,Won
+TND-0591,OPP-0774,CPPP,Law Enforcement,2026-03-08,2026-02-24,0.42,Submitted,Not required yet,100,2,1,,,,Not yet submitted
+TND-0592,OPP-0775,Direct RFP,Government,2024-05-31,2024-05-24,0.0,Not required,Issued,100,2,2,42.7,42.7,Us,Won
+TND-0593,OPP-0776,GeM,Government,2023-12-20,2023-12-13,0.79,Submitted,Issued,100,6,3,39.3,39.3,Us,Won
+TND-0594,OPP-0778,Direct RFP,Government,2024-04-03,2024-03-20,0.0,Not required,Not required yet,100,6,4,57.7,46.3,Competitor A,Lost
+TND-0595,OPP-0780,GeM,Defence,2025-11-21,2025-11-09,0.42,Requested from Finance,Not required yet,60,4,3,,,,Not yet submitted
+TND-0596,OPP-0781,State portal,Government,2025-03-12,2025-03-01,0.57,Submitted,Not required yet,100,6,1,28.3,27.0,Competitor D,Lost
+TND-0597,OPP-0782,CPPP,Law Enforcement,2025-08-08,2025-07-28,0.47,Submitted,Not required yet,100,2,2,23.7,20.5,Competitor B,Lost
+TND-0598,OPP-0783,GeM,Defence,2026-05-14,2026-05-04,0.57,Submitted,Not required yet,60,4,4,,,,Not yet submitted
+TND-0599,OPP-0784,CPPP,Government,2024-01-23,2024-01-13,0.33,Submitted,Not required yet,100,6,1,16.6,13.1,Competitor D,Lost
+TND-0600,OPP-0785,Direct RFP,Enterprise,2025-11-27,2025-11-19,0.0,Not required,Not required yet,60,3,1,,,,Not yet submitted
+TND-0601,OPP-0786,GeM,Defence,2023-12-18,2023-12-05,1.58,Submitted,Not required yet,100,6,1,78.9,78.9,Us,Lost
+TND-0602,OPP-0787,CPPP,Government,2024-09-10,2024-09-01,0.33,Submitted,Not required yet,100,5,5,16.5,14.9,Competitor D,Lost
+TND-0603,OPP-0789,CPPP,Government,2025-11-16,2025-11-02,1.23,Submitted,Not required yet,100,4,4,61.4,,,Under evaluation
+TND-0604,OPP-0791,GeM,Defence,2024-06-12,2024-05-28,0.79,Submitted,Not required yet,100,2,2,39.6,33.6,Competitor E,Lost
+TND-0605,OPP-0792,Direct RFP,Law Enforcement,2025-09-25,2025-09-13,0.0,Not required,Not required yet,100,4,2,5.9,5.6,Competitor D,Lost
+TND-0606,OPP-0793,CPPP,Government,2024-06-03,2024-05-23,1.45,Submitted,Issued,100,5,4,72.5,72.5,Us,Won
+TND-0607,OPP-0795,GeM,Defence,2025-02-18,2025-02-06,0.22,Submitted,Not required yet,100,7,6,11.2,9.3,Competitor E,Lost
+TND-0608,OPP-0797,Direct RFP,Law Enforcement,2024-10-07,2024-09-22,0.0,Not required,Issued,100,5,1,42.0,42.0,Us,Won
+TND-0609,OPP-0800,GeM,Government,2024-04-05,2024-03-28,3.61,Submitted,Not required yet,100,6,3,180.4,165.2,Competitor E,Lost
+TND-0610,OPP-0801,CPPP,Government,2025-08-19,2025-08-05,0.43,Submitted,Issued,100,7,2,21.7,21.7,Us,Won
+TND-0611,OPP-0802,Direct RFP,Defence,2026-01-28,2026-01-14,0.0,Not required,Not required yet,40,4,4,,,,Not yet submitted
+TND-0612,OPP-0803,Direct RFP,Government,2025-08-28,2025-08-15,0.0,Not required,Issued,100,7,2,6.5,6.5,Us,Won
+TND-0613,OPP-0805,CPPP,Government,2024-09-21,2024-09-13,0.86,Submitted,Not required yet,100,5,3,43.1,39.7,Competitor D,Lost
+TND-0614,OPP-0806,Direct RFP,Enterprise,2024-11-17,2024-11-08,0.0,Not required,Not required yet,100,3,3,86.2,84.1,Competitor E,Lost
+TND-0615,OPP-0807,GeM,Government,2025-10-29,2025-10-16,0.57,Submitted,Not required yet,100,6,6,28.7,,,Under evaluation
+TND-0616,OPP-0808,GeM,Defence,2024-12-21,2024-12-09,0.34,Submitted,Not required yet,100,4,1,17.0,17.0,Us,Lost
+TND-0617,OPP-0809,State portal,Government,2025-06-25,2025-06-18,2.88,Submitted,Not required yet,100,6,6,143.9,132.1,Competitor C,Lost
+TND-0618,OPP-0810,CPPP,Government,2024-06-17,2024-06-10,0.61,Submitted,Issued,100,2,2,30.5,30.5,Us,Won
+TND-0619,OPP-0811,CPPP,Government,2025-03-02,2025-02-15,0.35,Submitted,Not required yet,100,3,1,17.4,16.0,Competitor C,Lost
+TND-0620,OPP-0812,GeM,Law Enforcement,2025-08-04,2025-07-27,1.02,Submitted,Not required yet,100,3,3,51.0,40.9,Competitor A,Lost
+TND-0621,OPP-0813,State portal,Government,2024-08-11,2024-07-27,1.42,Submitted,Issued,100,5,3,71.2,71.2,Us,Won
+TND-0622,OPP-0814,Direct RFP,Law Enforcement,2026-04-18,2026-04-05,0.0,Not required,Not required yet,75,3,3,,,,Not yet submitted
+TND-0623,OPP-0815,GeM,Defence,2026-02-08,2026-01-25,0.74,Requested from Finance,Not required yet,60,6,5,,,,Not yet submitted
+TND-0624,OPP-0816,State portal,Government,2025-09-05,2025-08-24,0.27,Submitted,Not required yet,100,5,5,13.4,11.5,Competitor C,Lost
+TND-0625,OPP-0817,Direct RFP,Government,2025-02-22,2025-02-14,0.0,Not required,Issued,100,6,5,51.9,51.9,Us,Won
+TND-0626,OPP-0819,CPPP,Law Enforcement,2024-05-08,2024-04-24,0.87,Submitted,Not required yet,100,3,3,43.6,35.5,Competitor E,Lost
+TND-0627,OPP-0820,State portal,Law Enforcement,2025-03-20,2025-03-12,0.98,Submitted,Not required yet,100,5,2,49.0,46.8,Competitor C,Lost
+TND-0628,OPP-0821,GeM,Law Enforcement,2025-09-15,2025-09-01,1.86,Submitted,Not required yet,100,6,1,93.2,84.8,Competitor B,Lost
+TND-0629,OPP-0822,CPPP,Defence,2025-03-26,2025-03-14,1.56,Submitted,Issued,100,2,2,77.9,77.9,Us,Won
+TND-0630,OPP-0823,GeM,Government,2025-04-25,2025-04-17,1.81,Submitted,Issued,100,4,3,90.4,90.4,Us,Won
+TND-0631,OPP-0824,Direct RFP,Enterprise,2024-05-15,2024-05-06,0.0,Not required,Not required yet,100,5,5,38.6,34.7,Competitor C,Lost
+TND-0632,OPP-0826,GeM,Government,2025-04-14,2025-04-05,0.76,Submitted,Not required yet,100,6,6,38.1,30.7,Competitor E,Lost
+TND-0633,OPP-0827,GeM,Defence,2025-01-14,2025-01-07,1.6,Submitted,Issued,100,7,2,79.9,79.9,Us,Won
+TND-0634,OPP-0828,GeM,Government,2024-03-05,2024-02-21,0.39,Submitted,Not required yet,100,6,5,19.4,16.7,Competitor A,Lost
+TND-0635,OPP-0830,Direct RFP,Enterprise,2025-08-06,2025-07-27,0.0,Not required,Issued,100,2,2,26.1,26.1,Us,Won
+TND-0636,OPP-0831,Direct RFP,Enterprise,2025-10-05,2025-09-23,0.0,Not required,Not required yet,100,2,1,45.1,,,Under evaluation
+TND-0637,OPP-0833,Direct RFP,Government,2024-10-03,2024-09-24,0.0,Not required,Not required yet,100,7,7,28.0,27.2,Competitor E,Lost
+TND-0638,OPP-0836,Direct RFP,Law Enforcement,2025-02-19,2025-02-12,0.0,Not required,Not required yet,100,5,3,57.9,51.7,Competitor B,Lost
+TND-0639,OPP-0838,GeM,Enterprise,2025-05-07,2025-04-24,3.12,Submitted,Not required yet,100,3,2,156.1,142.7,Competitor C,Lost
+TND-0640,OPP-0840,GeM,Law Enforcement,2025-02-11,2025-02-01,0.57,Submitted,Issued,100,3,2,28.6,28.6,Us,Won
+TND-0641,OPP-0841,GeM,Law Enforcement,2024-08-20,2024-08-08,1.05,Submitted,Not required yet,100,7,6,52.6,51.5,Competitor C,Lost
+TND-0642,OPP-0842,Direct RFP,Enterprise,2025-11-29,2025-11-15,0.0,Not required,Not required yet,40,6,6,,,,Not yet submitted
+TND-0643,OPP-0844,CPPP,Defence,2024-06-13,2024-06-04,0.84,Submitted,Issued,100,3,3,41.8,41.8,Us,Won
+TND-0644,OPP-0845,Direct RFP,Enterprise,2025-05-09,2025-05-01,0.0,Not required,Not required yet,100,2,1,67.6,64.8,Competitor C,Lost
+TND-0645,OPP-0846,State portal,Law Enforcement,2025-05-31,2025-05-23,0.39,Submitted,Issued,100,3,1,19.6,19.6,Us,Won
+TND-0646,OPP-0848,State portal,Government,2025-11-30,2025-11-16,1.87,Submitted,Not required yet,75,6,3,,,,Not yet submitted
+TND-0647,OPP-0850,State portal,Government,2025-01-08,2024-12-26,0.54,Submitted,Issued,100,3,1,26.9,26.9,Us,Won
+TND-0648,OPP-0851,Direct RFP,Defence,2024-03-11,2024-02-28,0.0,Not required,Not required yet,100,2,1,21.0,19.9,Competitor B,Lost
+TND-0649,OPP-0852,GeM,Government,2024-02-20,2024-02-09,1.59,Submitted,Not required yet,100,7,3,79.3,64.2,Competitor D,Lost
+TND-0650,OPP-0853,GeM,Law Enforcement,2025-03-21,2025-03-07,0.24,Submitted,Not required yet,100,3,1,11.8,10.1,Competitor E,Lost
+TND-0651,OPP-0856,CPPP,Defence,2026-03-25,2026-03-10,2.06,Submitted,Not required yet,90,2,2,,,,Not yet submitted
+TND-0652,OPP-0858,Direct RFP,Defence,2024-10-30,2024-10-18,0.0,Not required,Not required yet,100,5,5,29.9,23.9,Competitor B,Lost
+TND-0653,OPP-0859,GeM,Defence,2025-07-22,2025-07-12,2.56,Submitted,Issued,100,5,2,128.2,128.2,Us,Won
+TND-0654,OPP-0860,GeM,Government,2025-02-22,2025-02-15,0.18,Submitted,Not required yet,100,3,3,8.9,8.6,Competitor B,Lost
+TND-0655,OPP-0861,GeM,Law Enforcement,2024-05-25,2024-05-13,0.15,Submitted,Not required yet,100,7,7,7.4,6.4,Competitor E,Lost
+TND-0656,OPP-0862,GeM,Government,2026-01-15,2026-01-04,0.67,Submitted,Not required yet,60,2,1,,,,Not yet submitted
+TND-0657,OPP-0864,State portal,Defence,2024-03-30,2024-03-17,0.17,Submitted,Issued,100,5,2,8.4,8.4,Us,Won
+TND-0658,OPP-0866,GeM,Government,2026-05-02,2026-04-20,0.46,Submitted,Not required yet,40,5,1,,,,Not yet submitted
+TND-0659,OPP-0868,GeM,Enterprise,2023-12-24,2023-12-14,1.27,Submitted,Issued,100,4,4,63.3,63.3,Us,Won
+TND-0660,OPP-0870,GeM,Law Enforcement,2025-10-21,2025-10-06,0.64,Submitted,Not required yet,100,2,1,32.0,,,Under evaluation
+TND-0661,OPP-0871,Direct RFP,Enterprise,2023-11-22,2023-11-15,0.0,Not required,Not required yet,100,5,2,125.1,103.0,Competitor D,Lost
+TND-0662,OPP-0872,Direct RFP,Enterprise,2024-01-05,2023-12-23,0.0,Not required,Issued,100,6,6,16.2,16.2,Us,Won
+TND-0663,OPP-0873,Direct RFP,Government,2025-03-22,2025-03-12,0.0,Not required,Not required yet,100,5,3,11.8,9.2,Competitor A,Lost
+TND-0664,OPP-0876,Direct RFP,Government,2024-01-06,2023-12-26,0.0,Not required,Not required yet,100,6,3,52.4,41.9,Competitor D,Lost
+TND-0665,OPP-0877,CPPP,Government,2024-03-03,2024-02-24,0.75,Submitted,Not required yet,100,7,1,37.3,35.2,Competitor C,Lost
+TND-0666,OPP-0878,GeM,Government,2025-02-19,2025-02-05,0.88,Submitted,Not required yet,100,6,3,43.9,43.9,Us,Lost
+TND-0667,OPP-0881,GeM,Law Enforcement,2023-11-17,2023-11-05,0.32,Submitted,Issued,100,3,3,16.2,16.2,Us,Won
+TND-0668,OPP-0882,GeM,Government,2024-07-15,2024-07-02,1.5,Submitted,Issued,100,4,3,75.1,75.1,Us,Won
+TND-0669,OPP-0883,GeM,Law Enforcement,2024-01-16,2024-01-09,0.62,Submitted,Not required yet,100,4,2,31.2,31.2,Us,Lost
+TND-0670,OPP-0884,CPPP,Government,2024-01-11,2024-01-04,1.22,Submitted,Issued,100,6,2,60.8,60.8,Us,Won
+TND-0671,OPP-0885,Direct RFP,Government,2024-07-06,2024-06-29,0.0,Not required,Issued,100,3,2,25.6,25.6,Us,Won
+TND-0672,OPP-0886,Direct RFP,Defence,2024-08-24,2024-08-11,0.0,Not required,Not required yet,100,5,2,33.6,29.6,Competitor A,Lost
+TND-0673,OPP-0887,State portal,Government,2024-03-04,2024-02-22,0.77,Submitted,Issued,100,2,2,38.5,38.5,Us,Won
+TND-0674,OPP-0888,GeM,Law Enforcement,2025-08-07,2025-07-28,1.74,Submitted,Not required yet,100,5,5,87.1,70.4,Competitor C,Lost
+TND-0675,OPP-0889,GeM,Government,2024-04-23,2024-04-16,0.79,Submitted,Issued,100,3,3,39.4,39.4,Us,Won
+TND-0676,OPP-0890,CPPP,Defence,2025-07-04,2025-06-21,0.56,Submitted,Not required yet,100,6,4,28.2,27.4,Competitor B,Lost
+TND-0677,OPP-0891,State portal,Law Enforcement,2025-01-18,2025-01-11,0.83,Submitted,Not required yet,100,4,2,41.5,39.3,Competitor A,Lost
+TND-0678,OPP-0892,GeM,Law Enforcement,2025-07-12,2025-07-01,1.88,Submitted,Not required yet,100,6,5,94.1,85.5,Competitor B,Lost
+TND-0679,OPP-0893,GeM,Defence,2025-11-29,2025-11-17,0.31,Requested from Finance,Not required yet,40,5,2,,,,Not yet submitted
+TND-0680,OPP-0895,CPPP,Government,2024-02-12,2024-01-29,0.67,Submitted,Not required yet,100,6,2,33.4,32.1,Competitor D,Lost
+TND-0681,OPP-0896,Direct RFP,Enterprise,2024-08-06,2024-07-27,0.0,Not required,Not required yet,100,2,1,9.0,8.0,Competitor E,Lost
+TND-0682,OPP-0897,GeM,Government,2025-04-25,2025-04-17,0.54,Submitted,Not required yet,100,6,1,26.8,26.8,Us,Lost
+TND-0683,OPP-0900,Direct RFP,Enterprise,2025-09-12,2025-09-05,0.0,Not required,Issued,100,4,2,28.0,28.0,Us,Won
+TND-0684,OPP-0901,CPPP,Government,2025-06-22,2025-06-07,0.5,Submitted,Not required yet,100,3,1,25.1,23.1,Competitor E,Lost
+TND-0685,OPP-0902,GeM,Government,2026-02-20,2026-02-06,0.13,Submitted,Not required yet,75,5,5,,,,Not yet submitted
+TND-0686,OPP-0903,GeM,Government,2024-05-19,2024-05-06,0.5,Submitted,Not required yet,100,7,3,25.0,20.9,Competitor C,Lost
+TND-0687,OPP-0904,State portal,Government,2024-05-02,2024-04-21,0.16,Submitted,Not required yet,100,5,1,8.1,6.3,Competitor E,Lost
+TND-0688,OPP-0905,CPPP,Law Enforcement,2024-09-11,2024-09-04,0.29,Submitted,Not required yet,100,7,5,14.6,11.4,Competitor D,Lost
+TND-0689,OPP-0906,State portal,Government,2025-12-27,2025-12-14,1.19,Pending,Not required yet,100,4,2,,,,Not yet submitted
+TND-0690,OPP-0908,Direct RFP,Government,2024-09-01,2024-08-23,0.0,Not required,Not required yet,100,3,1,22.4,19.3,Competitor B,Lost
+TND-0691,OPP-0909,GeM,Government,2024-05-26,2024-05-17,0.85,Submitted,Not required yet,100,2,1,42.7,40.0,Competitor D,Lost
+TND-0692,OPP-0911,Direct RFP,Defence,2025-04-15,2025-04-03,0.0,Not required,Not required yet,100,6,4,126.5,99.7,Competitor E,Lost
+TND-0693,OPP-0912,Direct RFP,Enterprise,2026-01-11,2025-12-31,0.0,Not required,Not required yet,40,3,1,,,,Not yet submitted
+TND-0694,OPP-0914,Direct RFP,Defence,2023-12-29,2023-12-18,0.0,Not required,Not required yet,100,7,1,35.0,33.1,Competitor A,Lost
+TND-0695,OPP-0915,CPPP,Defence,2024-05-27,2024-05-15,1.02,Submitted,Not required yet,100,3,1,51.1,41.8,Competitor E,Lost
+TND-0696,OPP-0916,GeM,Law Enforcement,2023-11-20,2023-11-06,0.21,Submitted,Not required yet,100,7,6,10.6,8.5,Competitor A,Lost
+TND-0697,OPP-0917,GeM,Government,2026-01-01,2025-12-23,0.58,Submitted,Not required yet,75,4,4,,,,Not yet submitted
+TND-0698,OPP-0918,Direct RFP,Government,2025-02-08,2025-01-24,0.0,Not required,Not required yet,100,6,4,27.4,26.2,Competitor A,Lost
+TND-0699,OPP-0919,CPPP,Government,2024-10-29,2024-10-18,0.44,Submitted,Not required yet,100,7,7,21.9,19.1,Competitor E,Lost
+TND-0700,OPP-0920,Direct RFP,Enterprise,2025-01-18,2025-01-09,0.0,Not required,Not required yet,100,5,3,36.3,30.1,Competitor B,Lost
+TND-0701,OPP-0921,State portal,Government,2025-01-13,2025-01-04,1.73,Submitted,Not required yet,100,5,2,86.3,84.8,Competitor E,Lost
+TND-0702,OPP-0922,GeM,Law Enforcement,2024-10-07,2024-09-27,1.08,Submitted,Not required yet,100,2,1,53.8,45.4,Competitor B,Lost
+TND-0703,OPP-0923,Direct RFP,Enterprise,2024-04-08,2024-04-01,0.0,Not required,Not required yet,100,2,1,29.6,23.9,Competitor E,Lost
+TND-0704,OPP-0924,CPPP,Government,2024-05-02,2024-04-19,1.03,Submitted,Not required yet,100,4,1,51.3,44.7,Competitor C,Lost
+TND-0705,OPP-0925,Direct RFP,Enterprise,2025-09-15,2025-09-08,0.0,Not required,Not required yet,100,3,1,117.6,93.1,Competitor C,Lost
+TND-0706,OPP-0926,Direct RFP,Defence,2024-04-21,2024-04-07,0.0,Not required,Issued,100,5,2,65.6,65.6,Us,Won
+TND-0707,OPP-0927,Direct RFP,Defence,2024-05-01,2024-04-24,0.0,Not required,Not required yet,100,3,3,21.8,21.1,Competitor E,Lost
+TND-0708,OPP-0928,CPPP,Law Enforcement,2025-12-24,2025-12-11,1.12,Pending,Not required yet,100,3,2,,,,Not yet submitted
+TND-0709,OPP-0929,State portal,Government,2024-03-05,2024-02-27,0.65,Submitted,Not required yet,100,5,1,32.3,32.3,Us,Lost
+TND-0710,OPP-0930,GeM,Law Enforcement,2024-09-07,2024-08-26,0.92,Submitted,Not required yet,100,5,1,45.9,41.0,Competitor E,Lost
+TND-0711,OPP-0931,State portal,Defence,2024-03-23,2024-03-09,0.77,Submitted,Issued,100,2,1,38.3,38.3,Us,Won
+TND-0712,OPP-0932,CPPP,Law Enforcement,2026-02-01,2026-01-25,1.84,Submitted,Not required yet,90,4,2,,,,Not yet submitted
+TND-0713,OPP-0933,Direct RFP,Enterprise,2025-03-03,2025-02-23,0.0,Not required,Issued,100,5,2,30.4,30.4,Us,Won
+TND-0714,OPP-0934,Direct RFP,Law Enforcement,2024-08-12,2024-08-03,0.0,Not required,Not required yet,100,7,1,86.4,76.8,Competitor D,Lost
+TND-0715,OPP-0935,Direct RFP,Government,2024-07-12,2024-06-29,0.0,Not required,Not required yet,100,3,3,28.2,25.7,Competitor C,Lost
+TND-0716,OPP-0936,CPPP,Defence,2024-11-30,2024-11-22,3.78,Submitted,Not required yet,100,7,6,188.8,170.3,Competitor A,Lost
+TND-0717,OPP-0938,CPPP,Government,2024-11-29,2024-11-21,2.98,Submitted,Not required yet,100,5,1,148.9,121.2,Competitor E,Lost
+TND-0718,OPP-0939,Direct RFP,Law Enforcement,2024-09-01,2024-08-21,0.0,Not required,Not required yet,100,4,4,19.7,19.5,Competitor A,Lost
+TND-0719,OPP-0940,Direct RFP,Government,2025-06-15,2025-06-06,0.0,Not required,Not required yet,100,5,5,28.0,22.6,Competitor A,Lost
+TND-0720,OPP-0941,GeM,Law Enforcement,2025-09-20,2025-09-06,0.63,Submitted,Not required yet,100,5,3,31.5,30.9,Competitor A,Lost
+TND-0721,OPP-0943,GeM,Government,2024-08-22,2024-08-13,1.19,Submitted,Not required yet,100,3,1,59.4,52.1,Competitor B,Lost
+TND-0722,OPP-0946,GeM,Government,2025-12-03,2025-11-24,0.68,Submitted,Not required yet,60,4,1,,,,Not yet submitted
+TND-0723,OPP-0947,Direct RFP,Law Enforcement,2025-02-19,2025-02-10,0.0,Not required,Issued,100,2,2,115.1,115.1,Us,Won
+TND-0724,OPP-0950,CPPP,Defence,2024-03-17,2024-03-06,0.37,Submitted,Not required yet,100,3,1,18.7,18.7,Us,Lost
+TND-0725,OPP-0953,Direct RFP,Enterprise,2024-11-08,2024-11-01,0.0,Not required,Issued,100,7,5,13.7,13.7,Us,Won
+TND-0726,OPP-0955,GeM,Law Enforcement,2024-05-06,2024-04-22,1.39,Submitted,Not required yet,100,4,4,69.5,66.6,Competitor A,Lost
+TND-0727,OPP-0956,GeM,Defence,2024-04-10,2024-03-31,0.63,Submitted,Not required yet,100,5,2,31.5,29.2,Competitor B,Lost
+TND-0728,OPP-0957,State portal,Law Enforcement,2025-12-13,2025-12-01,1.48,Submitted,Not required yet,60,7,4,,,,Not yet submitted
+TND-0729,OPP-0958,Direct RFP,Defence,2024-04-05,2024-03-22,0.0,Not required,Issued,100,2,2,7.3,7.3,Us,Won
+TND-0730,OPP-0959,CPPP,Government,2025-09-28,2025-09-19,0.18,Submitted,Not required yet,100,2,2,8.8,,,Under evaluation
+TND-0731,OPP-0960,GeM,Defence,2025-08-30,2025-08-15,1.43,Submitted,Not required yet,100,7,3,71.5,61.9,Competitor E,Lost
+TND-0732,OPP-0961,Direct RFP,Enterprise,2024-06-05,2024-05-28,0.0,Not required,Not required yet,100,5,1,55.8,44.0,Competitor E,Lost
+TND-0733,OPP-0962,Direct RFP,Enterprise,2025-04-16,2025-04-01,0.0,Not required,Not required yet,100,7,5,32.0,25.8,Competitor D,Lost
+TND-0734,OPP-0963,Direct RFP,Law Enforcement,2024-08-21,2024-08-06,0.0,Not required,Not required yet,100,3,2,36.5,35.5,Competitor C,Lost
+TND-0735,OPP-0964,CPPP,Government,2024-09-23,2024-09-08,0.67,Submitted,Not required yet,100,7,4,33.4,30.9,Competitor A,Lost
+TND-0736,OPP-0965,GeM,Government,2024-04-22,2024-04-07,0.78,Submitted,Not required yet,100,5,4,39.1,35.7,Competitor D,Lost
+TND-0737,OPP-0967,CPPP,Law Enforcement,2025-09-16,2025-09-09,1.39,Submitted,Not required yet,100,3,1,69.7,62.1,Competitor C,Lost
+TND-0738,OPP-0969,GeM,Government,2025-10-15,2025-10-01,0.97,Submitted,Not required yet,100,6,3,48.3,,,Under evaluation
+TND-0739,OPP-0970,Direct RFP,Government,2024-09-17,2024-09-03,0.0,Not required,Not required yet,100,6,6,116.0,111.3,Competitor D,Lost
+TND-0740,OPP-0971,GeM,Government,2024-08-27,2024-08-19,0.44,Submitted,Not required yet,100,2,1,22.2,22.2,Us,Lost
+TND-0741,OPP-0972,CPPP,Law Enforcement,2024-10-03,2024-09-24,1.17,Submitted,Issued,100,4,1,58.3,58.3,Us,Won
+TND-0742,OPP-0974,Direct RFP,Government,2023-12-15,2023-12-02,0.0,Not required,Not required yet,100,4,2,41.2,32.6,Competitor E,Lost
+TND-0743,OPP-0975,Direct RFP,Defence,2024-07-14,2024-07-05,0.0,Not required,Issued,100,6,2,23.4,23.4,Us,Won
+TND-0744,OPP-0976,Direct RFP,Enterprise,2024-05-02,2024-04-21,0.0,Not required,Not required yet,100,3,3,27.6,23.4,Competitor D,Lost
+TND-0745,OPP-0977,GeM,Government,2026-05-08,2026-05-01,0.67,Pending,Not required yet,60,4,4,,,,Not yet submitted
+TND-0746,OPP-0978,CPPP,Government,2023-11-25,2023-11-16,0.78,Submitted,Not required yet,100,4,1,39.0,34.5,Competitor C,Lost
+TND-0747,OPP-0980,Direct RFP,Enterprise,2025-07-06,2025-06-26,0.0,Not required,Not required yet,100,2,2,26.5,26.5,Us,Lost
+TND-0748,OPP-0982,State portal,Government,2025-11-02,2025-10-21,0.12,Submitted,Not required yet,100,2,1,6.0,,,Under evaluation
+TND-0749,OPP-0984,Direct RFP,Defence,2025-02-09,2025-02-02,0.0,Not required,Issued,100,3,1,34.3,34.3,Us,Won
+TND-0750,OPP-0985,GeM,Defence,2025-04-18,2025-04-03,0.22,Submitted,Issued,100,2,2,11.2,11.2,Us,Won
+TND-0751,OPP-0986,CPPP,Law Enforcement,2025-03-02,2025-02-17,0.36,Submitted,Not required yet,100,4,4,17.8,17.1,Competitor C,Lost
+TND-0752,OPP-0987,State portal,Government,2025-11-26,2025-11-19,0.77,Submitted,Not required yet,100,6,5,,,,Not yet submitted
+TND-0753,OPP-0988,GeM,Defence,2024-08-31,2024-08-23,0.64,Submitted,Not required yet,100,2,2,31.8,25.7,Competitor C,Lost
+TND-0754,OPP-0989,Direct RFP,Law Enforcement,2026-01-13,2026-01-05,0.0,Not required,Not required yet,90,2,1,,,,Not yet submitted
+TND-0755,OPP-0990,State portal,Law Enforcement,2024-05-18,2024-05-04,0.33,Submitted,Issued,100,3,1,16.6,16.6,Us,Won
+TND-0756,OPP-0991,Direct RFP,Government,2025-11-28,2025-11-13,0.0,Not required,Not required yet,100,7,6,,,,Not yet submitted
+TND-0757,OPP-0992,Direct RFP,Law Enforcement,2024-10-15,2024-10-08,0.0,Not required,Issued,100,7,4,25.9,25.9,Us,Won
+TND-0758,OPP-0993,Direct RFP,Law Enforcement,2024-06-16,2024-06-04,0.0,Not required,Issued,100,6,3,14.0,14.0,Us,Won
+TND-0759,OPP-0994,Direct RFP,Government,2024-01-12,2023-12-28,0.0,Not required,Not required yet,100,2,2,88.7,88.7,Us,Lost
+TND-0760,OPP-0995,Direct RFP,Law Enforcement,2024-10-03,2024-09-20,0.0,Not required,Issued,100,4,2,31.3,31.3,Us,Won
+TND-0761,OPP-0996,State portal,Law Enforcement,2025-07-14,2025-06-29,0.23,Submitted,Not required yet,100,2,2,11.6,9.1,Competitor E,Lost
+TND-0762,OPP-0998,State portal,Government,2024-05-13,2024-05-05,0.62,Submitted,Not required yet,100,3,3,31.1,27.5,Competitor A,Lost
+TND-0763,OPP-0999,Direct RFP,Enterprise,2024-07-21,2024-07-13,0.0,Not required,Not required yet,100,5,5,19.2,15.4,Competitor C,Lost
+TND-0764,OPP-1002,CPPP,Defence,2024-10-17,2024-10-02,3.78,Submitted,Not required yet,100,4,3,189.0,151.6,Competitor E,Lost
+TND-0765,OPP-1003,State portal,Defence,2024-09-01,2024-08-17,0.64,Submitted,Issued,100,4,2,32.1,32.1,Us,Won
+TND-0766,OPP-1005,Direct RFP,Law Enforcement,2025-03-01,2025-02-22,0.0,Not required,Not required yet,100,4,2,70.6,57.6,Competitor D,Lost
+TND-0767,OPP-1006,GeM,Law Enforcement,2024-10-17,2024-10-10,0.58,Submitted,Not required yet,100,4,1,29.0,28.2,Competitor E,Lost
+TND-0768,OPP-1007,CPPP,Law Enforcement,2024-04-22,2024-04-10,0.74,Submitted,Issued,100,3,1,36.8,36.8,Us,Won
+TND-0769,OPP-1008,GeM,Law Enforcement,2025-05-21,2025-05-08,0.77,Submitted,Issued,100,5,1,38.5,38.5,Us,Won
+TND-0770,OPP-1009,GeM,Law Enforcement,2025-03-07,2025-02-24,0.33,Submitted,Not required yet,100,4,3,16.3,14.2,Competitor D,Lost
+TND-0771,OPP-1010,CPPP,Government,2026-02-07,2026-01-25,0.86,Submitted,Not required yet,60,7,6,,,,Not yet submitted
+TND-0772,OPP-1015,State portal,Government,2026-02-02,2026-01-24,0.93,Submitted,Not required yet,40,2,1,,,,Not yet submitted
+TND-0773,OPP-1016,GeM,Defence,2023-12-04,2023-11-25,0.17,Submitted,Not required yet,100,2,1,8.5,8.0,Competitor E,Lost
+TND-0774,OPP-1017,GeM,Law Enforcement,2024-06-28,2024-06-14,1.3,Submitted,Issued,100,6,5,65.2,65.2,Us,Won
+TND-0775,OPP-1018,Direct RFP,Enterprise,2024-12-12,2024-11-29,0.0,Not required,Not required yet,100,2,1,21.9,17.9,Competitor D,Lost
+TND-0776,OPP-1019,Direct RFP,Law Enforcement,2025-08-05,2025-07-28,0.0,Not required,Not required yet,100,6,4,49.3,42.6,Competitor A,Lost
+TND-0777,OPP-1020,State portal,Defence,2025-08-06,2025-07-28,0.06,Submitted,Not required yet,100,7,4,3.2,2.7,Competitor C,Lost
+TND-0778,OPP-1021,State portal,Government,2023-12-05,2023-11-25,2.12,Submitted,Not required yet,100,4,4,105.8,98.7,Competitor D,Lost
+TND-0779,OPP-1022,CPPP,Law Enforcement,2025-11-10,2025-10-31,0.8,Submitted,Not required yet,100,3,2,40.0,,,Under evaluation
+TND-0780,OPP-1023,GeM,Enterprise,2025-04-27,2025-04-19,1.07,Submitted,Not required yet,100,2,1,53.3,41.7,Competitor B,Lost
+TND-0781,OPP-1024,GeM,Law Enforcement,2024-04-27,2024-04-12,0.33,Submitted,Not required yet,100,2,1,16.6,16.6,Us,Lost
+TND-0782,OPP-1025,CPPP,Government,2024-11-23,2024-11-08,0.75,Submitted,Not required yet,100,7,1,37.7,32.4,Competitor E,Lost
+TND-0783,OPP-1026,CPPP,Defence,2025-05-21,2025-05-09,0.23,Submitted,Not required yet,100,2,2,11.7,10.9,Competitor E,Lost
+TND-0784,OPP-1027,GeM,Government,2025-03-07,2025-02-22,0.22,Submitted,Not required yet,100,2,1,11.1,9.4,Competitor D,Lost
+TND-0785,OPP-1028,GeM,Law Enforcement,2024-11-04,2024-10-26,1.31,Submitted,Not required yet,100,2,1,65.6,58.5,Competitor E,Lost
+TND-0786,OPP-1029,GeM,Government,2024-05-03,2024-04-26,0.6,Submitted,Not required yet,100,4,1,30.1,26.6,Competitor A,Lost
+TND-0787,OPP-1030,Direct RFP,Government,2024-11-07,2024-10-23,0.0,Not required,Not required yet,100,3,1,28.6,26.2,Competitor D,Lost
+TND-0788,OPP-1031,State portal,Law Enforcement,2024-10-30,2024-10-21,1.25,Submitted,Not required yet,100,2,1,62.5,49.2,Competitor E,Lost
+TND-0789,OPP-1032,Direct RFP,Law Enforcement,2025-05-13,2025-04-30,0.0,Not required,Not required yet,100,6,1,49.1,47.0,Competitor C,Lost
+TND-0790,OPP-1033,CPPP,Defence,2025-05-04,2025-04-23,1.14,Submitted,Not required yet,100,2,2,57.0,46.2,Competitor A,Lost
+TND-0791,OPP-1034,GeM,Government,2025-06-27,2025-06-14,3.69,Submitted,Issued,100,5,4,184.7,184.7,Us,Won
+TND-0792,OPP-1036,State portal,Defence,2024-01-09,2023-12-29,1.02,Submitted,Not required yet,100,3,2,50.8,50.8,Us,Lost
+TND-0793,OPP-1037,Direct RFP,Government,2025-08-12,2025-08-01,0.0,Not required,Not required yet,100,7,6,51.2,40.5,Competitor B,Lost
+TND-0794,OPP-1038,Direct RFP,Enterprise,2025-05-18,2025-05-05,0.0,Not required,Not required yet,100,3,1,37.2,37.2,Us,Lost
+TND-0795,OPP-1039,GeM,Defence,2025-11-22,2025-11-15,2.03,Submitted,Not required yet,40,4,3,,,,Not yet submitted
+TND-0796,OPP-1040,Direct RFP,Enterprise,2024-06-12,2024-05-31,0.0,Not required,Issued,100,2,2,69.1,69.1,Us,Won
+TND-0797,OPP-1041,GeM,Law Enforcement,2024-03-26,2024-03-15,0.4,Submitted,Not required yet,100,3,2,19.8,19.8,Us,Lost
+TND-0798,OPP-1042,State portal,Government,2025-10-09,2025-09-24,2.77,Submitted,Not required yet,100,4,4,138.5,115.8,Competitor C,Lost
+TND-0799,OPP-1045,State portal,Defence,2024-07-20,2024-07-05,0.66,Submitted,Not required yet,100,5,2,32.8,32.8,Us,Lost
+TND-0800,OPP-1047,Direct RFP,Government,2025-08-11,2025-08-02,0.0,Not required,Not required yet,100,4,4,55.3,53.2,Competitor D,Lost
+TND-0801,OPP-1049,CPPP,Law Enforcement,2024-08-11,2024-08-04,2.73,Submitted,Not required yet,100,5,5,136.6,121.4,Competitor D,Lost
+TND-0802,OPP-1050,CPPP,Defence,2024-12-31,2024-12-18,1.21,Submitted,Not required yet,100,5,3,60.7,57.6,Competitor C,Lost
+TND-0803,OPP-1052,GeM,Defence,2026-04-11,2026-03-31,1.73,Requested from Finance,Not required yet,90,3,3,,,,Not yet submitted
+TND-0804,OPP-1053,State portal,Government,2025-09-01,2025-08-21,1.58,Submitted,Not required yet,100,6,5,79.0,77.9,Competitor C,Lost
+TND-0805,OPP-1055,State portal,Defence,2026-03-26,2026-03-18,1.12,Pending,Not required yet,60,5,3,,,,Not yet submitted
+TND-0806,OPP-1058,Direct RFP,Law Enforcement,2026-03-05,2026-02-25,0.0,Not required,Not required yet,100,2,2,,,,Not yet submitted
+TND-0807,OPP-1059,State portal,Defence,2024-06-26,2024-06-15,0.96,Submitted,Not required yet,100,6,2,48.2,43.2,Competitor C,Lost
+TND-0808,OPP-1060,GeM,Law Enforcement,2025-06-29,2025-06-18,0.3,Submitted,Not required yet,100,3,1,15.2,13.0,Competitor E,Lost
+TND-0809,OPP-1061,State portal,Government,2025-01-12,2024-12-30,0.41,Submitted,Not required yet,100,2,2,20.5,17.5,Competitor E,Lost
+TND-0810,OPP-1062,GeM,Law Enforcement,2024-01-11,2024-01-02,0.32,Submitted,Not required yet,100,3,1,16.1,16.1,Us,Lost
+TND-0811,OPP-1063,Direct RFP,Government,2024-10-25,2024-10-14,0.0,Not required,Not required yet,100,7,5,52.4,46.3,Competitor A,Lost
+TND-0812,OPP-1064,GeM,Government,2024-11-17,2024-11-08,0.38,Submitted,Not required yet,100,3,1,19.0,16.4,Competitor D,Lost
+TND-0813,OPP-1065,Direct RFP,Government,2024-10-29,2024-10-18,0.0,Not required,Not required yet,100,7,6,8.6,8.1,Competitor A,Lost
+TND-0814,OPP-1066,GeM,Defence,2025-05-31,2025-05-17,0.11,Submitted,Not required yet,100,2,1,5.4,4.3,Competitor A,Lost
+TND-0815,OPP-1068,State portal,Government,2024-04-27,2024-04-19,2.79,Submitted,Issued,100,6,5,139.4,139.4,Us,Won
+TND-0816,OPP-1069,CPPP,Law Enforcement,2024-03-31,2024-03-21,1.39,Submitted,Issued,100,5,1,69.6,69.6,Us,Won
+TND-0817,OPP-1070,GeM,Law Enforcement,2024-01-14,2024-01-03,0.55,Submitted,Issued,100,3,1,27.3,27.3,Us,Won
+TND-0818,OPP-1071,Direct RFP,Defence,2025-09-09,2025-08-29,0.0,Not required,Not required yet,100,7,5,213.7,196.8,Competitor C,Lost
+TND-0819,OPP-1072,GeM,Law Enforcement,2024-02-24,2024-02-09,0.98,Submitted,Not required yet,100,3,3,48.8,46.5,Competitor E,Lost
+TND-0820,OPP-1073,Direct RFP,Enterprise,2025-07-18,2025-07-03,0.0,Not required,Not required yet,100,6,1,19.5,19.0,Competitor E,Lost
+TND-0821,OPP-1074,Direct RFP,Enterprise,2025-05-20,2025-05-13,0.0,Not required,Not required yet,100,5,3,6.0,5.1,Competitor D,Lost
+TND-0822,OPP-1076,GeM,Government,2025-11-10,2025-11-01,0.13,Submitted,Not required yet,100,2,1,6.5,,,Under evaluation
+TND-0823,OPP-1077,GeM,Law Enforcement,2024-04-25,2024-04-14,0.28,Submitted,Not required yet,100,4,1,14.0,12.0,Competitor B,Lost
+TND-0824,OPP-1078,Direct RFP,Government,2024-09-05,2024-08-28,0.0,Not required,Not required yet,100,3,3,35.1,34.6,Competitor A,Lost
+TND-0825,OPP-1079,CPPP,Defence,2025-10-29,2025-10-14,4.87,Submitted,Not required yet,100,2,2,243.6,,,Under evaluation
+TND-0826,OPP-1080,Direct RFP,Law Enforcement,2025-11-08,2025-10-31,0.0,Not required,Not required yet,100,3,3,64.7,,,Under evaluation
+TND-0827,OPP-1082,GeM,Government,2025-01-29,2025-01-22,1.34,Submitted,Not required yet,100,5,2,67.0,53.1,Competitor C,Lost
+TND-0828,OPP-1083,GeM,Defence,2023-12-16,2023-12-06,1.61,Submitted,Not required yet,100,2,1,80.3,80.3,Us,Lost
+TND-0829,OPP-1084,Direct RFP,Enterprise,2024-08-28,2024-08-13,0.0,Not required,Issued,100,5,5,41.7,41.7,Us,Won
+TND-0830,OPP-1085,State portal,Government,2025-05-26,2025-05-19,0.84,Submitted,Not required yet,100,6,1,41.8,41.8,Us,Lost
+TND-0831,OPP-1086,Direct RFP,Law Enforcement,2025-12-17,2025-12-10,0.0,Not required,Not required yet,60,4,3,,,,Not yet submitted
+TND-0832,OPP-1087,Direct RFP,Government,2025-06-11,2025-06-01,0.0,Not required,Issued,100,2,1,32.9,32.9,Us,Won
+TND-0833,OPP-1088,GeM,Law Enforcement,2025-03-27,2025-03-13,0.2,Submitted,Not required yet,100,7,7,10.1,8.1,Competitor C,Lost
+TND-0834,OPP-1089,GeM,Law Enforcement,2025-08-20,2025-08-12,0.56,Submitted,Not required yet,100,5,4,28.2,22.3,Competitor B,Lost
+TND-0835,OPP-1090,GeM,Law Enforcement,2025-01-26,2025-01-19,0.21,Submitted,Not required yet,100,4,3,10.5,9.9,Competitor E,Lost
+TND-0836,OPP-1092,GeM,Government,2026-05-18,2026-05-04,0.25,Requested from Finance,Not required yet,75,6,1,,,,Not yet submitted
+TND-0837,OPP-1093,State portal,Law Enforcement,2025-02-07,2025-01-24,0.32,Submitted,Not required yet,100,2,2,15.9,12.7,Competitor E,Lost
+TND-0838,OPP-1095,GeM,Law Enforcement,2024-10-17,2024-10-09,2.34,Submitted,Not required yet,100,4,1,117.0,106.1,Competitor B,Lost
+TND-0839,OPP-1096,GeM,Law Enforcement,2024-02-19,2024-02-04,1.68,Submitted,Issued,100,3,3,84.0,84.0,Us,Won
+TND-0840,OPP-1100,Direct RFP,Government,2024-11-11,2024-11-04,0.0,Not required,Issued,100,6,4,64.9,64.9,Us,Won
+TND-0841,OPP-1101,State portal,Government,2023-12-28,2023-12-21,0.35,Submitted,Not required yet,100,5,2,17.4,16.1,Competitor C,Lost
+TND-0842,OPP-1102,GeM,Law Enforcement,2025-12-19,2025-12-11,0.74,Submitted,Not required yet,100,2,1,,,,Not yet submitted
+TND-0843,OPP-1105,Direct RFP,Enterprise,2025-09-15,2025-09-06,0.0,Not required,Not required yet,100,5,2,21.5,21.5,Us,Lost
+TND-0844,OPP-1106,State portal,Government,2024-07-29,2024-07-16,0.16,Submitted,Issued,100,7,3,8.0,8.0,Us,Won
+TND-0845,OPP-1107,CPPP,Defence,2025-10-14,2025-09-29,0.48,Submitted,Not required yet,100,5,2,24.2,,,Under evaluation
+TND-0846,OPP-1108,Direct RFP,Defence,2025-07-09,2025-06-29,0.0,Not required,Issued,100,4,1,50.6,50.6,Us,Won
+TND-0847,OPP-1109,Direct RFP,Enterprise,2024-03-19,2024-03-04,0.0,Not required,Issued,100,5,1,51.7,51.7,Us,Won
+TND-0848,OPP-1110,State portal,Law Enforcement,2024-09-29,2024-09-18,2.29,Submitted,Issued,100,3,3,114.7,114.7,Us,Won
+TND-0849,OPP-1112,CPPP,Defence,2026-01-12,2025-12-28,0.25,Submitted,Not required yet,75,7,4,,,,Not yet submitted
+TND-0850,OPP-1113,State portal,Law Enforcement,2025-04-04,2025-03-24,0.96,Submitted,Not required yet,100,2,2,48.1,37.7,Competitor D,Lost
+TND-0851,OPP-1114,State portal,Government,2025-03-16,2025-03-03,1.0,Submitted,Not required yet,100,3,1,50.2,41.7,Competitor D,Lost
+TND-0852,OPP-1115,GeM,Law Enforcement,2024-10-21,2024-10-14,0.51,Submitted,Not required yet,100,2,2,25.4,22.2,Competitor B,Lost
+TND-0853,OPP-1116,State portal,Government,2024-08-07,2024-07-25,0.5,Submitted,Issued,100,7,5,25.2,25.2,Us,Won
+TND-0854,OPP-1117,State portal,Government,2025-02-07,2025-01-24,0.54,Submitted,Not required yet,100,5,1,27.0,22.7,Competitor D,Lost
+TND-0855,OPP-1118,State portal,Defence,2025-04-07,2025-03-26,0.31,Submitted,Not required yet,100,5,1,15.4,14.5,Competitor D,Lost
+TND-0856,OPP-1119,GeM,Law Enforcement,2024-08-29,2024-08-19,0.18,Submitted,Not required yet,100,6,5,9.2,8.7,Competitor C,Lost
+TND-0857,OPP-1120,GeM,Government,2024-10-18,2024-10-09,2.34,Submitted,Not required yet,100,7,1,116.9,112.2,Competitor B,Lost
+TND-0858,OPP-1121,GeM,Law Enforcement,2024-03-31,2024-03-18,0.29,Submitted,Not required yet,100,2,2,14.4,13.8,Competitor E,Lost
+TND-0859,OPP-1122,GeM,Law Enforcement,2025-05-09,2025-04-25,0.42,Submitted,Not required yet,100,5,1,21.1,16.8,Competitor D,Lost
+TND-0860,OPP-1124,GeM,Law Enforcement,2024-11-27,2024-11-12,1.29,Submitted,Not required yet,100,3,2,64.3,55.8,Competitor D,Lost
+TND-0861,OPP-1127,GeM,Law Enforcement,2025-09-02,2025-08-23,0.21,Submitted,Issued,100,4,1,10.7,10.7,Us,Won
+TND-0862,OPP-1128,GeM,Government,2025-06-25,2025-06-16,1.07,Submitted,Not required yet,100,6,3,53.7,53.0,Competitor C,Lost
+TND-0863,OPP-1129,CPPP,Government,2023-12-04,2023-11-24,0.49,Submitted,Not required yet,100,4,1,24.6,22.2,Competitor D,Lost
+TND-0864,OPP-1130,GeM,Law Enforcement,2025-05-18,2025-05-05,3.96,Submitted,Not required yet,100,4,1,198.2,198.0,Competitor B,Lost
+TND-0865,OPP-1131,GeM,Government,2024-12-14,2024-12-04,0.38,Submitted,Issued,100,4,1,19.2,19.2,Us,Won
+TND-0866,OPP-1132,CPPP,Law Enforcement,2024-05-09,2024-05-01,1.1,Submitted,Not required yet,100,2,2,54.9,47.7,Competitor A,Lost
+TND-0867,OPP-1133,GeM,Government,2025-08-31,2025-08-16,1.38,Submitted,Not required yet,100,7,4,68.8,59.7,Competitor B,Lost
+TND-0868,OPP-1134,Direct RFP,Government,2025-01-02,2024-12-23,0.0,Not required,Not required yet,100,5,2,45.9,43.7,Competitor E,Lost
+TND-0869,OPP-1135,GeM,Government,2025-03-20,2025-03-05,0.43,Submitted,Not required yet,100,4,1,21.5,18.0,Competitor C,Lost
+TND-0870,OPP-1137,CPPP,Government,2025-10-03,2025-09-21,0.35,Submitted,Issued,100,2,1,17.7,17.7,Us,Won
+TND-0871,OPP-1138,Direct RFP,Enterprise,2025-04-21,2025-04-08,0.0,Not required,Not required yet,100,4,3,207.5,207.3,Competitor E,Lost
+TND-0872,OPP-1143,State portal,Defence,2024-04-30,2024-04-17,0.47,Submitted,Not required yet,100,5,1,23.3,21.0,Competitor C,Lost
+TND-0873,OPP-1145,GeM,Defence,2024-01-04,2023-12-23,1.07,Submitted,Not required yet,100,5,3,53.7,45.1,Competitor E,Lost
+TND-0874,OPP-1147,GeM,Government,2025-06-20,2025-06-12,0.43,Submitted,Not required yet,100,3,2,21.3,19.4,Competitor B,Lost
+TND-0875,OPP-1148,State portal,Defence,2024-12-19,2024-12-11,0.59,Submitted,Issued,100,4,2,29.4,29.4,Us,Won
+TND-0876,OPP-1150,Direct RFP,Defence,2024-10-03,2024-09-19,0.0,Not required,Not required yet,100,6,5,21.8,19.0,Competitor E,Lost
+TND-0877,OPP-1152,CPPP,Law Enforcement,2025-08-31,2025-08-22,0.7,Submitted,Not required yet,100,4,4,35.2,30.5,Competitor D,Lost
+TND-0878,OPP-1153,State portal,Law Enforcement,2026-01-26,2026-01-12,0.4,Submitted,Not required yet,90,2,1,,,,Not yet submitted
+TND-0879,OPP-1154,Direct RFP,Law Enforcement,2024-02-29,2024-02-16,0.0,Not required,Not required yet,100,4,3,20.2,19.6,Competitor C,Lost
+TND-0880,OPP-1155,GeM,Government,2024-10-07,2024-09-23,0.12,Submitted,Issued,100,5,4,5.8,5.8,Us,Won
+TND-0881,OPP-1156,State portal,Defence,2024-02-11,2024-01-28,0.62,Submitted,Not required yet,100,2,1,30.9,26.8,Competitor B,Lost
+TND-0882,OPP-1157,State portal,Law Enforcement,2025-03-17,2025-03-07,1.58,Submitted,Issued,100,5,1,79.1,79.1,Us,Won
+TND-0883,OPP-1159,Direct RFP,Law Enforcement,2023-12-01,2023-11-18,0.0,Not required,Not required yet,100,5,3,81.1,65.6,Competitor E,Lost
+TND-0884,OPP-1160,Direct RFP,Government,2024-01-19,2024-01-09,0.0,Not required,Issued,100,6,4,14.7,14.7,Us,Won
+TND-0885,OPP-1161,Direct RFP,Enterprise,2024-05-22,2024-05-14,0.0,Not required,Issued,100,3,2,55.4,55.4,Us,Won
+TND-0886,OPP-1162,Direct RFP,Law Enforcement,2025-07-10,2025-06-25,0.0,Not required,Not required yet,100,4,1,23.0,23.0,Us,Lost
+TND-0887,OPP-1163,Direct RFP,Government,2024-03-25,2024-03-17,0.0,Not required,Not required yet,100,5,3,15.0,12.8,Competitor C,Lost
+TND-0888,OPP-1167,Direct RFP,Defence,2026-01-27,2026-01-18,0.0,Not required,Not required yet,90,4,1,,,,Not yet submitted
+TND-0889,OPP-1169,GeM,Law Enforcement,2024-11-11,2024-10-31,0.33,Submitted,Not required yet,100,6,4,16.4,13.5,Competitor D,Lost
+TND-0890,OPP-1171,State portal,Government,2025-01-03,2024-12-20,0.47,Submitted,Not required yet,100,5,2,23.5,23.5,Us,Lost
+TND-0891,OPP-1172,Direct RFP,Government,2025-05-26,2025-05-19,0.0,Not required,Not required yet,100,6,4,26.4,25.9,Competitor B,Lost
+TND-0892,OPP-1174,GeM,Law Enforcement,2024-03-22,2024-03-15,1.47,Submitted,Not required yet,100,5,4,73.7,61.9,Competitor E,Lost
+TND-0893,OPP-1176,GeM,Law Enforcement,2024-03-22,2024-03-12,0.32,Submitted,Issued,100,7,2,16.0,16.0,Us,Won
+TND-0894,OPP-1177,Direct RFP,Government,2025-01-18,2025-01-08,0.0,Not required,Not required yet,100,2,2,19.7,19.4,Competitor A,Lost
+TND-0895,OPP-1178,GeM,Defence,2024-07-11,2024-06-28,1.61,Submitted,Not required yet,100,7,4,80.3,73.2,Competitor E,Lost
+TND-0896,OPP-1179,Direct RFP,Government,2024-05-09,2024-04-30,0.0,Not required,Not required yet,100,7,2,48.8,39.7,Competitor B,Lost
+TND-0897,OPP-1181,Direct RFP,Government,2025-01-27,2025-01-13,0.0,Not required,Not required yet,100,5,5,32.3,30.8,Competitor E,Lost
+TND-0898,OPP-1182,Direct RFP,Defence,2025-01-05,2024-12-29,0.0,Not required,Issued,100,5,3,39.3,39.3,Us,Won
+TND-0899,OPP-1183,State portal,Law Enforcement,2025-07-31,2025-07-21,0.55,Submitted,Not required yet,100,6,2,27.7,27.7,Us,Lost
+TND-0900,OPP-1184,Direct RFP,Enterprise,2025-01-26,2025-01-14,0.0,Not required,Not required yet,100,7,7,37.7,32.4,Competitor B,Lost
+TND-0901,OPP-1185,Direct RFP,Defence,2024-02-01,2024-01-25,0.0,Not required,Not required yet,100,4,2,39.7,31.0,Competitor A,Lost
+TND-0902,OPP-1186,GeM,Defence,2024-07-30,2024-07-17,0.56,Submitted,Issued,100,3,3,28.2,28.2,Us,Won
+TND-0903,OPP-1187,State portal,Law Enforcement,2024-06-24,2024-06-10,1.73,Submitted,Not required yet,100,4,4,86.3,79.7,Competitor D,Lost
+TND-0904,OPP-1188,GeM,Defence,2024-08-13,2024-08-01,0.28,Submitted,Issued,100,2,1,14.2,14.2,Us,Won
+TND-0905,OPP-1190,GeM,Law Enforcement,2025-05-21,2025-05-07,0.98,Submitted,Not required yet,100,5,5,49.0,43.5,Competitor B,Lost
+TND-0906,OPP-1191,CPPP,Law Enforcement,2024-04-23,2024-04-09,0.16,Submitted,Issued,100,5,3,7.9,7.9,Us,Won
+TND-0907,OPP-1192,GeM,Government,2024-03-11,2024-03-02,0.15,Submitted,Issued,100,4,4,7.6,7.6,Us,Won
+TND-0908,OPP-1193,State portal,Government,2026-01-18,2026-01-11,1.16,Submitted,Not required yet,100,6,3,,,,Not yet submitted
+TND-0909,OPP-1194,CPPP,Law Enforcement,2024-08-16,2024-08-02,5.06,Submitted,Issued,100,3,1,252.9,252.9,Us,Won
+TND-0910,OPP-1195,Direct RFP,Enterprise,2025-01-12,2025-01-03,0.0,Not required,Issued,100,7,4,44.0,44.0,Us,Won
+TND-0911,OPP-1196,Direct RFP,Government,2025-03-03,2025-02-22,0.0,Not required,Not required yet,100,3,1,79.4,63.1,Competitor B,Lost
+TND-0912,OPP-1197,Direct RFP,Enterprise,2025-12-01,2025-11-23,0.0,Not required,Not required yet,90,5,3,,,,Not yet submitted
+TND-0913,OPP-1198,State portal,Law Enforcement,2023-11-22,2023-11-08,1.31,Submitted,Not required yet,100,5,1,65.4,60.5,Competitor B,Lost
+TND-0914,OPP-1199,CPPP,Defence,2024-10-22,2024-10-11,0.56,Submitted,Not required yet,100,3,1,28.0,22.2,Competitor D,Lost
+TND-0915,OPP-1200,State portal,Government,2025-12-23,2025-12-12,0.83,Submitted,Not required yet,100,6,4,,,,Not yet submitted
+TND-0916,OPP-1201,Direct RFP,Defence,2024-08-05,2024-07-24,0.0,Not required,Not required yet,100,6,2,43.0,35.9,Competitor B,Lost
+TND-0917,OPP-1202,GeM,Government,2024-04-20,2024-04-13,0.31,Submitted,Not required yet,100,5,2,15.4,15.4,Us,Lost
+TND-0918,OPP-1203,GeM,Government,2024-01-11,2024-01-02,0.69,Submitted,Issued,100,3,1,34.4,34.4,Us,Won
+TND-0919,OPP-1204,GeM,Government,2025-10-16,2025-10-01,0.78,Submitted,Not required yet,100,7,1,39.1,34.4,Competitor C,Lost
+TND-0920,OPP-1205,Direct RFP,Law Enforcement,2025-09-12,2025-08-30,0.0,Not required,Not required yet,100,4,3,10.1,8.3,Competitor C,Lost
+TND-0921,OPP-1207,CPPP,Law Enforcement,2024-10-15,2024-10-08,0.9,Submitted,Issued,100,2,2,45.0,45.0,Us,Won
+TND-0922,OPP-1208,CPPP,Government,2025-01-05,2024-12-22,0.68,Submitted,Not required yet,100,2,2,34.1,33.7,Competitor A,Lost
+TND-0923,OPP-1209,Direct RFP,Enterprise,2025-02-23,2025-02-15,0.0,Not required,Issued,100,3,2,73.4,73.4,Us,Won
+TND-0924,OPP-1210,GeM,Law Enforcement,2026-02-22,2026-02-15,0.68,Pending,Not required yet,40,5,3,,,,Not yet submitted
+TND-0925,OPP-1211,GeM,Defence,2024-04-27,2024-04-17,1.57,Submitted,Issued,100,3,1,78.3,78.3,Us,Won
+TND-0926,OPP-1212,CPPP,Defence,2025-04-20,2025-04-09,1.31,Submitted,Not required yet,100,5,4,65.3,53.8,Competitor C,Lost
+TND-0927,OPP-1213,Direct RFP,Government,2023-12-13,2023-11-29,0.0,Not required,Not required yet,100,3,1,34.6,34.1,Competitor A,Lost
+TND-0928,OPP-1214,CPPP,Defence,2024-09-28,2024-09-15,0.27,Submitted,Not required yet,100,4,2,13.7,13.3,Competitor B,Lost
+TND-0929,OPP-1216,Direct RFP,Enterprise,2025-03-30,2025-03-23,0.0,Not required,Not required yet,100,2,2,27.7,25.2,Competitor D,Lost
+TND-0930,OPP-1217,Direct RFP,Defence,2026-04-28,2026-04-16,0.0,Not required,Not required yet,100,4,3,,,,Not yet submitted
+TND-0931,OPP-1219,State portal,Law Enforcement,2026-03-29,2026-03-19,0.51,Submitted,Not required yet,60,7,7,,,,Not yet submitted
+TND-0932,OPP-1221,State portal,Government,2024-08-28,2024-08-20,0.33,Submitted,Not required yet,100,3,1,16.3,14.8,Competitor A,Lost
+TND-0933,OPP-1222,Direct RFP,Enterprise,2024-09-23,2024-09-13,0.0,Not required,Not required yet,100,2,2,62.1,60.7,Competitor B,Lost
+TND-0934,OPP-1223,GeM,Law Enforcement,2024-07-23,2024-07-10,0.51,Submitted,Not required yet,100,4,1,25.7,25.7,Us,Lost
+TND-0935,OPP-1225,Direct RFP,Enterprise,2025-12-16,2025-12-02,0.0,Not required,Not required yet,90,5,3,,,,Not yet submitted
+TND-0936,OPP-1226,GeM,Government,2025-10-05,2025-09-20,0.8,Submitted,Not required yet,100,5,3,39.9,39.4,Competitor C,Lost
+TND-0937,OPP-1229,Direct RFP,Enterprise,2024-05-31,2024-05-20,0.0,Not required,Not required yet,100,3,3,100.3,92.4,Competitor C,Lost
+TND-0938,OPP-1232,CPPP,Law Enforcement,2024-11-13,2024-11-01,1.95,Submitted,Issued,100,6,1,97.5,97.5,Us,Won
+TND-0939,OPP-1233,State portal,Law Enforcement,2026-01-01,2025-12-17,0.7,Submitted,Not required yet,40,7,4,,,,Not yet submitted
+TND-0940,OPP-1236,Direct RFP,Enterprise,2024-08-07,2024-07-31,0.0,Not required,Not required yet,100,4,2,26.2,25.2,Competitor C,Lost
+TND-0941,OPP-1237,Direct RFP,Government,2026-01-20,2026-01-12,0.0,Not required,Not required yet,100,6,2,,,,Not yet submitted
+TND-0942,OPP-1239,Direct RFP,Government,2024-02-18,2024-02-10,0.0,Not required,Not required yet,100,2,2,23.3,19.1,Competitor A,Lost
+TND-0943,OPP-1241,CPPP,Government,2025-01-10,2024-12-30,1.72,Submitted,Not required yet,100,3,2,85.8,79.7,Competitor D,Lost
+TND-0944,OPP-1242,GeM,Government,2024-03-04,2024-02-26,0.31,Submitted,Issued,100,6,5,15.6,15.6,Us,Won
+TND-0945,OPP-1243,Direct RFP,Defence,2024-04-11,2024-04-02,0.0,Not required,Issued,100,3,2,4.1,4.1,Us,Won
+TND-0946,OPP-1244,State portal,Government,2025-09-27,2025-09-20,0.66,Submitted,Not required yet,100,3,1,33.0,27.4,Competitor A,Lost
+TND-0947,OPP-1245,Direct RFP,Law Enforcement,2025-10-05,2025-09-26,0.0,Not required,Not required yet,100,4,3,21.0,16.7,Competitor D,Lost
+TND-0948,OPP-1247,GeM,Government,2026-02-02,2026-01-26,0.19,Submitted,Not required yet,60,4,3,,,,Not yet submitted
+TND-0949,OPP-1249,GeM,Defence,2024-12-07,2024-11-30,0.83,Submitted,Not required yet,100,4,2,41.7,40.5,Competitor C,Lost
+TND-0950,OPP-1250,GeM,Government,2024-09-01,2024-08-17,0.23,Submitted,Not required yet,100,6,5,11.5,10.4,Competitor B,Lost
+TND-0951,OPP-1252,CPPP,Government,2026-01-14,2026-01-04,0.33,Pending,Not required yet,60,7,2,,,,Not yet submitted
+TND-0952,OPP-1253,Direct RFP,Enterprise,2025-06-24,2025-06-15,0.0,Not required,Not required yet,100,3,3,8.7,7.6,Competitor B,Lost
+TND-0953,OPP-1254,State portal,Government,2025-11-19,2025-11-04,0.39,Submitted,Not required yet,100,3,1,19.5,,,Under evaluation
+TND-0954,OPP-1256,GeM,Defence,2025-03-21,2025-03-06,0.52,Submitted,Not required yet,100,6,6,25.8,24.7,Competitor C,Lost
+TND-0955,OPP-1258,Direct RFP,Government,2023-12-19,2023-12-10,0.0,Not required,Issued,100,2,2,12.4,12.4,Us,Won
+TND-0956,OPP-1259,State portal,Government,2025-10-02,2025-09-25,1.13,Submitted,Not required yet,100,2,2,56.7,46.4,Competitor B,Lost
+TND-0957,OPP-1261,GeM,Defence,2024-03-11,2024-03-02,0.67,Submitted,Not required yet,100,6,1,33.7,29.5,Competitor B,Lost
+TND-0958,OPP-1262,Direct RFP,Enterprise,2025-08-16,2025-08-06,0.0,Not required,Issued,100,3,2,25.2,25.2,Us,Won
+TND-0959,OPP-1264,GeM,Law Enforcement,2024-10-22,2024-10-08,2.93,Submitted,Not required yet,100,3,2,146.3,116.8,Competitor B,Lost
+TND-0960,OPP-1265,GeM,Defence,2025-01-30,2025-01-22,0.19,Submitted,Not required yet,100,4,1,9.4,8.0,Competitor D,Lost
+TND-0961,OPP-1266,GeM,Enterprise,2023-11-29,2023-11-18,0.22,Submitted,Not required yet,100,3,3,11.1,10.2,Competitor A,Lost
+TND-0962,OPP-1268,Direct RFP,Government,2024-05-09,2024-04-25,0.0,Not required,Not required yet,100,6,3,27.6,22.9,Competitor C,Lost
+TND-0963,OPP-1269,GeM,Law Enforcement,2023-12-23,2023-12-14,1.42,Submitted,Not required yet,100,2,2,71.1,65.5,Competitor C,Lost
+TND-0964,OPP-1270,CPPP,Government,2024-03-18,2024-03-08,0.32,Submitted,Issued,100,2,1,16.1,16.1,Us,Won
+TND-0965,OPP-1271,GeM,Government,2025-06-24,2025-06-11,2.47,Submitted,Not required yet,100,4,2,123.3,103.0,Competitor A,Lost
+TND-0966,OPP-1272,Direct RFP,Government,2025-02-28,2025-02-19,0.0,Not required,Not required yet,100,4,4,71.0,63.4,Competitor C,Lost
+TND-0967,OPP-1275,GeM,Law Enforcement,2024-05-02,2024-04-24,0.32,Submitted,Issued,100,5,2,16.1,16.1,Us,Won
+TND-0968,OPP-1276,CPPP,Defence,2024-10-10,2024-09-27,1.48,Submitted,Issued,100,6,1,74.2,74.2,Us,Won
+TND-0969,OPP-1277,GeM,Government,2025-03-01,2025-02-22,0.42,Submitted,Issued,100,3,1,21.2,21.2,Us,Won
+TND-0970,OPP-1279,GeM,Law Enforcement,2024-08-14,2024-07-30,0.9,Submitted,Not required yet,100,6,3,45.2,37.0,Competitor B,Lost
+TND-0971,OPP-1281,GeM,Law Enforcement,2025-12-06,2025-11-26,0.47,Submitted,Not required yet,40,3,1,,,,Not yet submitted
+TND-0972,OPP-1282,State portal,Defence,2025-08-27,2025-08-15,0.31,Submitted,Not required yet,100,7,3,15.3,12.8,Competitor B,Lost
+TND-0973,OPP-1284,State portal,Government,2025-11-30,2025-11-20,0.53,Pending,Not required yet,40,4,1,,,,Not yet submitted
+TND-0974,OPP-1285,GeM,Law Enforcement,2024-01-21,2024-01-14,1.01,Submitted,Not required yet,100,3,3,50.3,47.3,Competitor C,Lost
+TND-0975,OPP-1286,GeM,Government,2025-05-09,2025-04-25,0.27,Submitted,Not required yet,100,5,2,13.4,13.4,Us,Lost
+TND-0976,OPP-1288,Direct RFP,Government,2024-04-07,2024-03-29,0.0,Not required,Not required yet,100,5,3,102.3,94.7,Competitor E,Lost
+TND-0977,OPP-1289,CPPP,Government,2026-02-12,2026-02-04,0.22,Pending,Not required yet,75,3,3,,,,Not yet submitted
+TND-0978,OPP-1290,CPPP,Defence,2024-01-14,2024-01-06,1.0,Submitted,Not required yet,100,7,5,50.0,50.0,Us,Lost
+TND-0979,OPP-1291,GeM,Defence,2024-07-03,2024-06-26,2.03,Submitted,Issued,100,7,3,101.3,101.3,Us,Won
+TND-0980,OPP-1292,CPPP,Government,2024-05-24,2024-05-10,1.46,Submitted,Issued,100,5,1,73.0,73.0,Us,Won
+TND-0981,OPP-1293,Direct RFP,Government,2024-01-08,2023-12-29,0.0,Not required,Not required yet,100,5,2,69.0,64.3,Competitor C,Lost
+TND-0982,OPP-1294,Direct RFP,Enterprise,2024-09-18,2024-09-03,0.0,Not required,Issued,100,3,2,26.0,26.0,Us,Won
+TND-0983,OPP-1295,State portal,Law Enforcement,2025-08-21,2025-08-14,0.33,Submitted,Not required yet,100,2,1,16.3,14.1,Competitor E,Lost
+TND-0984,OPP-1296,GeM,Law Enforcement,2025-04-16,2025-04-05,0.39,Submitted,Not required yet,100,5,4,19.6,18.7,Competitor E,Lost
+TND-0985,OPP-1298,Direct RFP,Enterprise,2024-03-24,2024-03-12,0.0,Not required,Not required yet,100,2,2,87.0,86.3,Competitor D,Lost
+TND-0986,OPP-1299,GeM,Law Enforcement,2025-07-22,2025-07-07,0.51,Submitted,Not required yet,100,6,2,25.3,20.9,Competitor C,Lost
+TND-0987,OPP-1300,Direct RFP,Enterprise,2025-12-31,2025-12-17,0.0,Not required,Not required yet,60,7,4,,,,Not yet submitted
+TND-0988,OPP-1302,GeM,Law Enforcement,2024-09-26,2024-09-11,2.57,Submitted,Issued,100,2,2,128.7,128.7,Us,Won
+TND-0989,OPP-1304,CPPP,Government,2024-08-31,2024-08-22,1.29,Submitted,Issued,100,5,5,64.4,64.4,Us,Won
+TND-0990,OPP-1305,State portal,Law Enforcement,2024-03-05,2024-02-24,1.46,Submitted,Not required yet,100,4,3,72.8,62.1,Competitor D,Lost
+TND-0991,OPP-1306,Direct RFP,Defence,2024-08-14,2024-08-01,0.0,Not required,Not required yet,100,2,1,34.2,33.1,Competitor D,Lost
+TND-0992,OPP-1310,Direct RFP,Government,2024-09-05,2024-08-24,0.0,Not required,Not required yet,100,3,1,103.5,85.0,Competitor C,Lost
+TND-0993,OPP-1312,State portal,Government,2025-02-07,2025-01-25,0.4,Submitted,Not required yet,100,6,2,20.2,16.6,Competitor E,Lost
+TND-0994,OPP-1313,GeM,Defence,2026-02-04,2026-01-22,0.61,Submitted,Not required yet,75,5,2,,,,Not yet submitted
+TND-0995,OPP-1316,GeM,Law Enforcement,2024-09-08,2024-08-30,0.61,Submitted,Issued,100,2,1,30.6,30.6,Us,Won
+TND-0996,OPP-1320,CPPP,Government,2025-08-29,2025-08-20,0.69,Submitted,Not required yet,100,4,1,34.6,27.7,Competitor E,Lost
+TND-0997,OPP-1323,Direct RFP,Defence,2025-11-09,2025-10-27,0.0,Not required,Not required yet,100,6,4,27.8,,,Under evaluation
+TND-0998,OPP-1324,GeM,Law Enforcement,2025-10-21,2025-10-12,0.28,Submitted,Not required yet,100,7,4,13.9,,,Under evaluation
+TND-0999,OPP-1325,GeM,Law Enforcement,2026-03-12,2026-02-28,0.91,Pending,Not required yet,100,2,2,,,,Not yet submitted
+TND-1000,OPP-1328,Direct RFP,Defence,2025-10-17,2025-10-03,0.0,Not required,Not required yet,100,3,2,51.8,,,Under evaluation
+TND-1001,OPP-1330,GeM,Government,2025-10-31,2025-10-23,0.9,Submitted,Not required yet,100,2,1,44.8,,,Under evaluation
+TND-1002,OPP-1331,Direct RFP,Government,2024-07-13,2024-07-01,0.0,Not required,Not required yet,100,6,2,80.8,67.3,Competitor D,Lost
+TND-1003,OPP-1333,GeM,Defence,2025-07-05,2025-06-26,2.12,Submitted,Not required yet,100,6,3,106.1,87.3,Competitor D,Lost
+TND-1004,OPP-1334,State portal,Law Enforcement,2025-06-06,2025-05-29,1.02,Submitted,Issued,100,2,1,51.0,51.0,Us,Won
+TND-1005,OPP-1338,Direct RFP,Enterprise,2025-09-10,2025-08-28,0.0,Not required,Not required yet,100,2,1,84.7,80.2,Competitor A,Lost
+TND-1006,OPP-1339,State portal,Government,2025-04-26,2025-04-19,1.1,Submitted,Not required yet,100,3,2,55.0,49.0,Competitor D,Lost
+TND-1007,OPP-1340,Direct RFP,Enterprise,2025-07-09,2025-06-26,0.0,Not required,Issued,100,4,1,40.1,40.1,Us,Won
+TND-1008,OPP-1341,Direct RFP,Government,2024-03-27,2024-03-14,0.0,Not required,Not required yet,100,2,1,14.6,13.0,Competitor E,Lost
+TND-1009,OPP-1342,GeM,Law Enforcement,2025-05-26,2025-05-16,0.76,Submitted,Issued,100,4,3,38.1,38.1,Us,Won
+TND-1010,OPP-1343,Direct RFP,Enterprise,2024-03-15,2024-03-05,0.0,Not required,Not required yet,100,2,2,13.5,12.4,Competitor D,Lost
+TND-1011,OPP-1344,State portal,Law Enforcement,2024-11-18,2024-11-07,0.33,Submitted,Issued,100,3,2,16.3,16.3,Us,Won
+TND-1012,OPP-1345,CPPP,Government,2025-03-26,2025-03-17,0.74,Submitted,Not required yet,100,5,2,37.0,36.2,Competitor C,Lost
+TND-1013,OPP-1346,GeM,Government,2024-04-28,2024-04-18,2.84,Submitted,Not required yet,100,3,2,142.1,142.1,Us,Lost
+TND-1014,OPP-1347,State portal,Defence,2024-06-08,2024-05-28,0.91,Submitted,Not required yet,100,2,2,45.3,42.3,Competitor D,Lost
+TND-1015,OPP-1348,Direct RFP,Government,2025-07-07,2025-06-27,0.0,Not required,Not required yet,100,5,1,19.1,16.3,Competitor E,Lost
+TND-1016,OPP-1350,State portal,Defence,2024-07-17,2024-07-06,1.59,Submitted,Not required yet,100,4,1,79.4,67.2,Competitor C,Lost
+TND-1017,OPP-1351,GeM,Law Enforcement,2024-04-03,2024-03-20,0.22,Submitted,Not required yet,100,5,4,11.2,9.2,Competitor D,Lost
+TND-1018,OPP-1352,GeM,Law Enforcement,2024-01-19,2024-01-06,0.5,Submitted,Not required yet,100,4,1,24.8,22.2,Competitor A,Lost
+TND-1019,OPP-1353,CPPP,Law Enforcement,2025-10-15,2025-10-04,0.32,Submitted,Not required yet,100,7,5,15.8,,,Under evaluation
+TND-1020,OPP-1354,GeM,Government,2024-12-25,2024-12-18,0.46,Submitted,Not required yet,100,3,2,23.0,21.4,Competitor A,Lost
+TND-1021,OPP-1355,GeM,Government,2024-06-17,2024-06-05,0.47,Submitted,Not required yet,100,2,1,23.7,21.2,Competitor E,Lost
+TND-1022,OPP-1356,State portal,Defence,2024-10-31,2024-10-17,0.65,Submitted,Issued,100,6,1,32.5,32.5,Us,Won
+TND-1023,OPP-1357,GeM,Defence,2025-02-04,2025-01-25,0.81,Submitted,Issued,100,5,2,40.7,40.7,Us,Won
+TND-1024,OPP-1358,GeM,Government,2024-04-26,2024-04-17,0.38,Submitted,Issued,100,7,1,18.9,18.9,Us,Won
+TND-1025,OPP-1359,GeM,Defence,2024-03-26,2024-03-11,2.96,Submitted,Issued,100,4,2,147.9,147.9,Us,Won
+TND-1026,OPP-1360,Direct RFP,Law Enforcement,2025-05-08,2025-04-27,0.0,Not required,Not required yet,100,4,1,33.4,28.2,Competitor D,Lost
+TND-1027,OPP-1361,CPPP,Law Enforcement,2025-05-13,2025-05-01,0.8,Submitted,Not required yet,100,3,2,40.2,33.5,Competitor B,Lost
+TND-1028,OPP-1362,GeM,Defence,2024-09-07,2024-08-25,1.32,Submitted,Not required yet,100,3,3,66.0,59.4,Competitor E,Lost
+TND-1029,OPP-1363,GeM,Defence,2024-09-14,2024-09-07,0.13,Submitted,Issued,100,5,2,6.4,6.4,Us,Won
+TND-1030,OPP-1365,Direct RFP,Enterprise,2025-02-26,2025-02-11,0.0,Not required,Issued,100,4,3,15.2,15.2,Us,Won
+TND-1031,OPP-1366,GeM,Law Enforcement,2024-05-16,2024-05-07,0.6,Submitted,Issued,100,5,4,30.0,30.0,Us,Won
+TND-1032,OPP-1367,GeM,Government,2025-09-02,2025-08-19,2.94,Submitted,Not required yet,100,6,2,147.0,116.1,Competitor C,Lost
+TND-1033,OPP-1368,GeM,Defence,2024-01-29,2024-01-18,0.23,Submitted,Not required yet,100,6,1,11.6,10.3,Competitor A,Lost
+TND-1034,OPP-1369,CPPP,Law Enforcement,2024-02-16,2024-02-06,0.39,Submitted,Not required yet,100,2,2,19.5,18.0,Competitor D,Lost
+TND-1035,OPP-1371,GeM,Government,2025-11-15,2025-11-04,2.08,Submitted,Not required yet,100,4,2,103.9,,,Under evaluation
+TND-1036,OPP-1372,CPPP,Government,2024-03-20,2024-03-10,2.06,Submitted,Not required yet,100,5,3,102.9,98.2,Competitor A,Lost
+TND-1037,OPP-1374,Direct RFP,Law Enforcement,2025-02-04,2025-01-28,0.0,Not required,Not required yet,100,6,5,26.0,20.4,Competitor D,Lost

@@ -1,0 +1,61 @@
+action_id,raised_in,raised_date,action,owner,due_date,status
+ACT-001,Weekly pipeline review,2025-11-10,Escalate payment delay,Finance,2025-11-15,Overdue
+ACT-002,Weekly pipeline review,2025-10-03,Book demo with end user,Pre-sales Lead,2025-10-10,Closed
+ACT-003,Weekly pipeline review,2025-10-28,Book demo with end user,Pre-sales Lead,2025-11-02,Overdue
+ACT-004,Weekly pipeline review,2025-10-10,Confirm budget approval with customer,AM 01,2025-10-15,Overdue
+ACT-005,Weekly pipeline review,2025-10-12,Escalate payment delay,Finance,2025-10-26,Closed
+ACT-006,Weekly pipeline review,2025-10-29,Confirm delivery and installation date,Delivery Lead,2025-11-12,Overdue
+ACT-007,Weekly pipeline review,2025-10-31,Confirm delivery and installation date,Delivery Lead,2025-11-07,Overdue
+ACT-008,Weekly pipeline review,2025-10-14,Chase PO after award,AM 09,2025-10-19,Closed
+ACT-009,Weekly pipeline review,2025-10-13,Update CRM close date and next step,AM 04,2025-10-20,Overdue
+ACT-010,Weekly pipeline review,2025-10-19,Confirm budget approval with customer,AM 09,2025-10-22,Closed
+ACT-011,Weekly pipeline review,2025-11-13,Update CRM close date and next step,AM 09,2025-11-27,Closed
+ACT-012,Weekly pipeline review,2025-11-07,Chase PO after award,AM 06,2025-11-14,Overdue
+ACT-013,Weekly pipeline review,2025-10-26,Get OEM authorisation letter,Bid Manager,2025-11-09,Closed
+ACT-014,Weekly pipeline review,2025-10-13,Escalate payment delay,Finance,2025-10-20,Closed
+ACT-015,Weekly pipeline review,2025-10-12,Share revised commercials,AM 07,2025-10-26,Closed
+ACT-016,Weekly pipeline review,2025-11-20,Share revised commercials,AM 02,2025-11-25,Open
+ACT-017,Weekly pipeline review,2025-09-30,Chase PO after award,AM 09,2025-10-14,Overdue
+ACT-018,Weekly pipeline review,2025-10-24,Chase PO after award,AM 08,2025-10-27,Closed
+ACT-019,Weekly pipeline review,2025-09-26,Share revised commercials,AM 01,2025-10-01,Overdue
+ACT-020,Weekly pipeline review,2025-11-12,Submit pre-bid queries,Bid Manager,2025-11-17,Closed
+ACT-021,Weekly pipeline review,2025-10-28,Update CRM close date and next step,AM 04,2025-11-04,Closed
+ACT-022,Weekly pipeline review,2025-10-08,Arrange PoC hardware,Pre-sales Lead,2025-10-11,Closed
+ACT-023,Weekly pipeline review,2025-10-08,Submit pre-bid queries,Bid Manager,2025-10-11,Closed
+ACT-024,Weekly pipeline review,2025-10-31,Collect EMD refund,Finance,2025-11-14,Closed
+ACT-025,Weekly pipeline review,2025-10-23,Get OEM authorisation letter,Bid Manager,2025-10-26,Closed
+ACT-026,Weekly pipeline review,2025-11-04,Arrange PoC hardware,Pre-sales Lead,2025-11-11,Closed
+ACT-027,Weekly pipeline review,2025-10-14,Book demo with end user,Pre-sales Lead,2025-10-21,Closed
+ACT-028,Weekly pipeline review,2025-11-04,Chase PO after award,AM 06,2025-11-07,Overdue
+ACT-029,Weekly pipeline review,2025-11-07,Update CRM close date and next step,AM 08,2025-11-10,Overdue
+ACT-030,Weekly pipeline review,2025-10-14,Escalate payment delay,Finance,2025-10-17,Closed
+ACT-031,Weekly pipeline review,2025-11-13,Collect EMD refund,Finance,2025-11-16,Overdue
+ACT-032,Weekly pipeline review,2025-10-11,Chase PO after award,AM 07,2025-10-25,Closed
+ACT-033,Weekly pipeline review,2025-10-14,Share revised commercials,AM 02,2025-10-19,Closed
+ACT-034,Weekly pipeline review,2025-10-16,Update CRM close date and next step,AM 10,2025-10-21,Closed
+ACT-035,Weekly pipeline review,2025-10-20,Collect EMD refund,Finance,2025-10-27,Closed
+ACT-036,Weekly pipeline review,2025-10-22,Confirm budget approval with customer,AM 06,2025-11-05,Closed
+ACT-037,Weekly pipeline review,2025-10-08,Get OEM authorisation letter,Bid Manager,2025-10-22,Closed
+ACT-038,Weekly pipeline review,2025-11-05,Submit pre-bid queries,Bid Manager,2025-11-19,Overdue
+ACT-039,Weekly pipeline review,2025-10-17,Confirm budget approval with customer,AM 02,2025-10-24,Closed
+ACT-040,Weekly pipeline review,2025-10-15,Book demo with end user,Pre-sales Lead,2025-10-20,Closed
+ACT-041,Weekly pipeline review,2025-10-28,Arrange PoC hardware,Pre-sales Lead,2025-11-11,Closed
+ACT-042,Weekly pipeline review,2025-11-08,Book demo with end user,Pre-sales Lead,2025-11-13,Overdue
+ACT-043,Weekly pipeline review,2025-10-07,Confirm delivery and installation date,Delivery Lead,2025-10-21,Closed
+ACT-044,Weekly pipeline review,2025-11-12,Share revised commercials,AM 05,2025-11-17,Closed
+ACT-045,Weekly pipeline review,2025-11-04,Collect EMD refund,Finance,2025-11-07,Closed
+ACT-046,Weekly pipeline review,2025-11-12,Get OEM authorisation letter,Bid Manager,2025-11-19,Closed
+ACT-047,Weekly pipeline review,2025-09-29,Escalate payment delay,Finance,2025-10-13,Overdue
+ACT-048,Weekly pipeline review,2025-10-27,Escalate payment delay,Finance,2025-11-01,Closed
+ACT-049,Weekly pipeline review,2025-10-21,Get OEM authorisation letter,Bid Manager,2025-10-26,Closed
+ACT-050,Weekly pipeline review,2025-11-06,Confirm budget approval with customer,AM 03,2025-11-13,Closed
+ACT-051,Weekly pipeline review,2025-11-05,Submit pre-bid queries,Bid Manager,2025-11-10,Closed
+ACT-052,Weekly pipeline review,2025-11-04,Book demo with end user,Pre-sales Lead,2025-11-07,Closed
+ACT-053,Weekly pipeline review,2025-11-08,Get OEM authorisation letter,Bid Manager,2025-11-13,Overdue
+ACT-054,Weekly pipeline review,2025-10-18,Arrange PoC hardware,Pre-sales Lead,2025-10-25,Closed
+ACT-055,Weekly pipeline review,2025-11-01,Book demo with end user,Pre-sales Lead,2025-11-15,Closed
+ACT-056,Weekly pipeline review,2025-10-14,Confirm budget approval with customer,AM 08,2025-10-19,Overdue
+ACT-057,Weekly pipeline review,2025-10-30,Update CRM close date and next step,AM 05,2025-11-06,Overdue
+ACT-058,Weekly pipeline review,2025-10-07,Share revised commercials,AM 01,2025-10-14,Closed
+ACT-059,Weekly pipeline review,2025-10-23,Book demo with end user,Pre-sales Lead,2025-10-30,Closed
+ACT-060,Weekly pipeline review,2025-10-12,Arrange PoC hardware,Pre-sales Lead,2025-10-15,Closed
